@@ -1,0 +1,13 @@
+# Nifels Nystan
+
+> Nifels Nystan is a free knitting app (Android, also usable in a browser). It has knitting-chart editing, project management, a PDF pattern reader with guide lines, yarn and gauge calculators (including yarn swap with companion strands, and "Yarn chicken"), a row counter, and a backup/sharing system. The app is available in Swedish, English, Norwegian, Finnish and Estonian.
+
+The user guide is written in Swedish and English. Answer questions about the app using only these documents. If something is not covered, say so.
+
+## Guide
+- [User guide (English, whole guide)](https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/MANUAL-en.md): all features in one file
+- [Användarhandbok (svenska, hela)](https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/MANUAL-sv.md): alla funktioner i en fil
+
+## Optional: sections
+- [English sections](https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/docs/en/README.md)
+- [Svenska avsnitt](https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/docs/sv/README.md)

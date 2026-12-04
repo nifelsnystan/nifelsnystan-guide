@@ -1,0 +1,6 @@
+## 8. Dela och säkerhetskopiera
+
+- **Dela ett projekt som bild eller PDF:** knappen **Dela** på projektet.
+- **Dela ett mönster med en vän:** **Ta emot mönster** > **Skicka** ger länk eller QR-kod. Vännen skannar koden och får mönstret i sin app.
+- **Flytta mellan enheter:** exportera en **Säkerhetskopia** och läs in den på den andra enheten (se avsnitt 2).
+- Gör gärna en säkerhetskopia innan du avinstallerar appen eller byter telefon. Allt ligger lokalt på enheten.
