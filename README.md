@@ -13,7 +13,7 @@ Du kan ställa frågor om appen direkt till en AI som läser handboken. / You ca
 - 🇬🇧 [Ask Claude](https://claude.ai/new?q=Read%20https%3A//raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/MANUAL-en.md%20and%20answer%20my%20questions%20about%20the%20Nifels%20Nystan%20app%20based%20on%20that%20guide.%20My%20first%20question%3A%20) · [Ask ChatGPT](https://chatgpt.com/?q=Read%20https%3A//raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/MANUAL-en.md%20and%20answer%20my%20questions%20about%20the%20Nifels%20Nystan%20app%20based%20on%20that%20guide.%20My%20first%20question%3A%20)
 
 Fungerar länken inte? Kopiera adressen till handboken och klistra in den i valfri AI-chatt tillsammans med din fråga:
-`https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/MANUAL-sv.md` (svenska) · `https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/MANUAL-en.md` (English)
+`https://raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/MANUAL-sv.md` (svenska) · `https://raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/MANUAL-en.md` (English)
 
 ## Hjälp oss förbättra boken / Help improve the guide
 Hittar du något som saknas eller är fel? Öppna ett *Issue* här på GitHub, eller hör av dig på Instagram (@nifelsnystan) eller i Discord. / Found something missing or wrong? Open an Issue here, or get in touch on Instagram (@nifelsnystan) or Discord.
