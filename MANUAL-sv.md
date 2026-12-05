@@ -127,6 +127,12 @@ Svaret visas som grönt (räcker), gult (knappt) eller rött (räcker inte) med 
 
 **Checklista inför garnbyte.** Bocka av punkterna: provlapp, fibrer, trådar, meter och marginal, totalpris. Bockarna sparas per projekt.
 
+**Öknings-/minskningsräknare.** Hjälper dig att fördela ökningar och minskningar jämnt utan att maskorna klumpar ihop sig.
+- **På ett varv:** Fyll i nuvarande maskantal och hur många maskor du vill öka (`+`) eller minska (`−`). Appen räknar ut en balanserad fördelning över hela varvet.
+- **Över flera varv:** Fyll i totalt antal maskor att öka eller minska, över hur många varv det ska ske samt om ändringen görs i båda sidor (2 m per gång) eller i ena sidan (1 m per gång).
+- **Skapa räknare av detta:** Vid fördelning över flera varv kan du skapa en extra formningsräknare direkt i projektets varvräknare (`+`), som räknar ner till nästa ändring och ger ifrån sig ett pling och blinkar varje gång det är dags.
+
+
 ## 6. PDF-läsaren
 
 På fliken PDF läser du mönstrets PDF. Varje projekt kan ha en egen PDF.
