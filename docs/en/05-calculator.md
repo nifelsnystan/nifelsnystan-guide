@@ -27,3 +27,9 @@ The answer is shown as green (enough), yellow (only just) or red (not enough) wi
 **Needle size.** Enter mm to get the nearest US size.
 
 **Yarn swap checklist.** Tick off the points: swatch, fibers, strands, meters and margin, total price. The ticks are saved per project.
+
+**Increase / Decrease Calculator.** Helps you distribute increases and decreases evenly without stitches bunching up at the end.
+- **Single row:** Enter your current stitch count and how many stitches to increase (`+`) or decrease (`−`). The app calculates a balanced distribution across the entire row.
+- **Multiple rows:** Enter the total number of stitches to increase or decrease, over how many rows it should happen, and whether shaping occurs on both sides (2 sts per time) or one side (1 st per time).
+- **Create counter from this:** When shaping over multiple rows, you can add a secondary shaping counter directly inside your active project's row counter (`+`), which counts down to the next shaping row and chimes and flashes whenever it is time.
+
