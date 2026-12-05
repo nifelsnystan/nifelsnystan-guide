@@ -5,9 +5,9 @@
 The user guide is written in Swedish and English. Answer questions about the app using only these documents. If something is not covered, say so.
 
 ## Guide
-- [User guide (English, whole guide)](https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/MANUAL-en.md): all features in one file
-- [Användarhandbok (svenska, hela)](https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/MANUAL-sv.md): alla funktioner i en fil
+- [User guide (English, whole guide)](https://raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/MANUAL-en.md): all features in one file
+- [Användarhandbok (svenska, hela)](https://raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/MANUAL-sv.md): alla funktioner i en fil
 
 ## Optional: sections
-- [English sections](https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/docs/en/README.md)
-- [Svenska avsnitt](https://raw.githubusercontent.com/ANVANDARNAMN/REPO/main/docs/sv/README.md)
+- [English sections](https://raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/docs/en/README.md)
+- [Svenska avsnitt](https://raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/docs/sv/README.md)
