@@ -1,30 +1,30 @@
 # Nifels Nystan – Användarhandbok
 
-*Version 1 (utkast). Appen är gratis, kräver inget konto och har ingen reklam. Dina projekt sparas på din egen enhet.*
+*Version 1.1. Appen är gratis, kräver inget konto och har ingen reklam. Dina projekt sparas på din egen enhet.*
 
 ## 1. Kom igång
 
 Nifels Nystan är en app för dig som stickar. Du kan rita och läsa in diagram, hålla ordning på projekt, läsa PDF-mönster med hjälp av markeringslinjer, räkna garn och kostnad och hålla koll på varven.
 
-**Fyra flikar** längst upp:
+**Fyra flikar** i huvudmenyn:
 
 | Flik | Vad du gör där |
 |---|---|
-| **Projekt** | Skapa, välja, döpa om, arkivera, dela och säkerhetskopiera projekt |
+| **Projekt** | Skapa, välja, döpa om, markera färdiga, dela och säkerhetskopiera projekt |
 | **Diagram** | Rita och redigera stickdiagram (rutnät) i färg eller med symboler |
-| **Omräknare** | Stickfasthet, garnbyte och kostnad, Yarn chicken, stickstorlek, checklista |
+| **Varvräknare** | Håll koll på varv, maskor, mönsterrader och formningsräknare |
 | **PDF** | Läs mönster-PDF:er, markera var du är och visa ditt diagram i läsaren |
 
 **Längst upp i appen** finns också:
 - **Logotypen** – tryck på den för att se länkar till Instagram, Discord och stöd till utvecklingen.
-- **Varvräknaren** – en knapp som öppnar en räknare (se avsnitt 7).
+- **Kalkylatorikonen** – öppnar **Omräknare** direkt (se avsnitt 5).
 - **Flaggan** – välj språk. Appen finns på svenska, engelska, norska, finska och estniska. Första gången du startar appen får du välja språk.
 
 **Snabbstart**
 1. Tryck **Nytt projekt** på fliken Projekt.
-2. Gå till **Diagram**, välj storlek och börja rita – eller **Läs in diagram** från en bild eller PDF.
-3. Ladda upp mönstrets PDF på fliken **PDF** om du vill läsa den i appen.
-4. Använd **Omräknare** när du ska byta garn eller är osäker på om garnet räcker.
+2. Ladda upp mönstrets PDF på fliken **PDF** om du vill läsa den i appen, eller gå till **Diagram** för att rita eller läsa in ett diagram.
+3. Öppna **Varvräknare** när du börjar sticka för att följa varv, maskor och mönsterrader.
+4. Tryck på **kalkylatorikonen** uppe till höger när du vill mäta stickfasthet, räkna garnbyte eller kontrollera om garnet räcker.
 
 ## 2. Projekt
 
@@ -32,18 +32,19 @@ Fliken Projekt visar alla dina projekt.
 
 - **Nytt projekt** skapar ett nytt, tomt projekt.
 - **Lista / Bilder** växlar mellan en lista med knappar och en bildvy.
-- **Pågående / Alla** – Pågående visar bara projekt som inte är arkiverade. Siffran visar antalet.
-- Tryck på ett projekt för att öppna det.
+- **Pågående / Alla** – Pågående visar bara projekt som inte är markerade som färdiga. Siffran visar antalet.
+- Tryck på ett projekt för att öppna det direkt i **PDF**-läsaren.
 
 **Knappar på varje projekt**
 
 | Knapp | Funktion |
 |---|---|
-| **Välj omslag** | Välj en bild till projektet: *Foton och samlingar* eller *Ta foto* |
+| **Lägg till bild** | Lägg till fler foton i projektets bildgalleri |
+| **Välj omslag** | Välj en omslagsbild till projektet: *Foton och samlingar* eller *Ta foto* |
 | **Byt namn** | Namnet blir ett fält som du skriver i direkt |
-| **Detaljer** | Skriv in uppgifter om projektet, till exempel garn och stickstorlek, och egna anteckningar. En punkt på knappen visar att det finns innehåll |
-| **Dela** | Dela projektet som bild eller PDF, eller via sociala medier. Bilden får appens logotyp |
-| **Arkivera / Återta** | Flyttar ett färdigt projekt ur listan Pågående. Du kan återta det när du vill |
+| **Anteckningar** | Skriv in uppgifter om projektet, till exempel garn och stickstorlek, och egna anteckningar. En punkt på knappen visar att det finns innehåll |
+| **Dela** | Skapar ett delningskort med projektets bild i full storlek, projektnamnet i vinrött och statusbricka (**Pågående / Färdig**) i en läsbar ram. Har projektet flera bilder kan du svepa eller stega (`‹ ›`) mellan dem innan du delar eller sparar |
+| **Färdig / Återta** | Markerar ett projekt som färdigt och flyttar det ur listan Pågående. Du kan återta det när du vill |
 | **Ta bort** | Tar bort projektet. Tryck två gånger för att bekräfta |
 
 **Ta emot mönster** (på fliken Projekt) öppnar panelen *Dela mönster*:
@@ -65,13 +66,13 @@ På fliken Diagram ritar du stickdiagram som en bild av rutor, i färg eller med
 
 **Lägen**
 - **Flerfärg:** välj en färg i paletten och måla genom att trycka eller dra över rutorna.
-- **Struktur:** välj en symbol och placera den i rutorna. Symbolerna är `/ \ ° V ^ • x Ω ><` samt snedstreck över 2, 3 och 4 rutor. Symbolen hamnar centrerad i rutan.
+- **Struktur:** välj bland 15 färdiga symboler (`/ \ ° V ^ • x Ω ><` samt snedstreck över 2, 3 och 4 rutor) eller skriv in ett **eget valfritt tecken eller symbol** i den 16:e rutan (`+`) och placera det i rutorna. Symbolen hamnar centrerad i rutan.
 - **Markera:** markera ett område och arbeta med det (se nedan).
 - **Flytta:** dra för att flytta dig i diagrammet utan att måla.
 
 **Färger.** Paletten har åtta färger. Tryck på **+** för att lägga till fler från ett färghjul (upp till 24 färger). **Ändra vald färg** byter färg på den valda färgen i hela diagrammet.
 
-**Teckenförklaring.** Under diagrammet visas alla symboler du använt. Skriv vad varje symbol betyder (max 20 tecken). Teckenförklaringen följer med när du sparar diagrammet.
+**Teckenförklaring.** Under diagrammet visas alla symboler du använt (inklusive eventuellt eget tecken). Skriv vad varje symbol betyder (max 20 tecken). Teckenförklaringen följer med när du sparar diagrammet.
 
 **Sudda, Ångra och Töm.** Suddgummit tömmer rutan du trycker på. Ångra backar steg för steg. **Töm diagram** tömmer allt (tryck två gånger).
 
@@ -99,7 +100,7 @@ Det finns också ett läge för **stickat foto**. Där försöker appen tolka f�
 
 ## 5. Omräknare
 
-Fliken Omräknare har flera kort. Dina inmatningar sparas i projektet.
+Tryck på **kalkylatorikonen** uppe till höger för att öppna Omräknare. Alla verktyg ligger som hopfällbara kort och dina inmatningar sparas i projektet.
 
 **Stickfasthet.** Skriv in mönstrets maskor och varv per 10 cm och dina egna från provlappen. Appen visar hur många procent du avviker, vad det betyder för plagget och om du bör prova större eller mindre stickor. Tvätta och torka provlappen innan du mäter.
 
@@ -121,7 +122,9 @@ Tjockleken är en uppskattning. Fluffiga garn som mohair ser ofta tjockare ut ä
 **Yarn chicken – räcker garnet?** Hjälp när du är osäker på om garnet räcker.
 - **Före start:** jämför vad mönstret kräver med det du har (gram, eller meter om garnet skiljer sig).
 - **Under stickning:** fyll in garn vid start, garn kvar nu och hur långt du kommit (varv, cm eller procent). Välj **form**: *Rakt*, *Växer* (sjal) eller *Avtar* (mössa), eftersom åtgången per varv ändras med formen.
-Svaret visas som grönt (räcker), gult (knappt) eller rött (räcker inte) med tips.
+- **Spela (🧶 Spela):** Öppnar minispelet *Yarn Chicken* där du kan testa nerverna i en paus från stickningen.
+
+Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räcker inte) med tips.
 
 **Stickstorlek.** Skriv mm och få närmaste US-storlek.
 
@@ -132,30 +135,37 @@ Svaret visas som grönt (räcker), gult (knappt) eller rött (räcker inte) med 
 - **Över flera varv:** Fyll i totalt antal maskor att öka eller minska, över hur många varv det ska ske samt om ändringen görs i båda sidor (2 m per gång) eller i ena sidan (1 m per gång).
 - **Skapa räknare av detta:** Vid fördelning över flera varv kan du skapa en extra formningsräknare direkt i projektets varvräknare (`+`), som räknar ner till nästa ändring och ger ifrån sig ett pling och blinkar varje gång det är dags.
 
+**Måttband & stickfasthetslinjal.** Mät stickning och stickor direkt mot skärmen i verklig skala:
+- **Kalibrera:** Kalibrera skärmen en gång genom att lägga ett vanligt **bankkort (`85,6 × 54,0 mm`)** eller en **4×2 LEGO-bit (`31,8 × 15,8 mm`)** mot skärmen och dra reglaget tills rutan matchar exakt. Inställningen sparas på enheten.
+- **Måttband:** Mät i **cm** eller **inch** med två flyttbara markörer (**A** och **B**) som visar exakt avstånd emellan.
+- **Stickfasthet:** Visar en mätram på **10 cm** eller **5 cm** mot skärmen. Fyll i hur många maskor och varv du räknar innanför ramen och tryck **Använd i projektets stickfasthet** för att föra över värdena direkt.
+- **Stickmätare:** Lägg en omärkt sticka direkt mot cirkeln på skärmen och dra reglaget tills cirkeln matchar stickans tjocklek (`2,0–10,0 mm` samt US-storlek).
 
 ## 6. PDF-läsaren
 
 På fliken PDF läser du mönstrets PDF. Varje projekt kan ha en egen PDF.
 
 - **Ladda upp PDF** / **Byt PDF** / **Ta bort PDF**.
-- **Sidminiatyrer** högst upp – tryck på en sida för att hoppa dit. Pilarna ‹ › bläddrar.
+- **Sidminiatyrer** högst upp – tryck på en sida för att hoppa dit så att hela sidan syns. Pilarna ‹ › bläddrar mellan sidorna.
 - **Zoom:** knapparna − och +, och siffran i mitten återställer till 100 %. I helskärm kan du också nypa med två fingrar.
-- **Helskärm** ger mer plats. Tryck **✕ Stäng** för att gå ut, och **Dölj verktyg** för att få ännu mer yta.
+- **Visa verktyg / Dölj verktyg:** Verktygen är dolda som standard för att ge maximal läsyta. Tryck **Visa verktyg** för att fälla fram linjer, färgjustering och export.
+- **Helskärm** ger ännu mer plats. Tryck **✕ Stäng** för att gå tillbaka.
 - **Linjer:** en gul lodrät och en vinröd vågrät markeringslinje med små nystan som handtag. Dra dem för att markera var du är. Linjerna minns sin plats per sida. **Linjer** slår på och av dem och **Mjukare linjer** gör dem svagare.
 - **Mjukare färger** sänker färgstyrkan på sidan eller diagrammet.
 - **Mitt diagram** (växlaren högst upp) visar projektets diagram i läsaren. Där kan du också spara det som PDF eller bild.
 
 ## 7. Varvräknaren
 
-Knappen **Varvräknare** högst upp öppnar en räknare som du kan använda i alla projekt.
-- Räkna upp eller ner med **+1**, **−1** och **+5**.
+Fliken **Varvräknare** i huvudmenyn öppnar en räknare som du kan använda i alla projekt.
+- Välj mellan lägena **Varv** och **Maskor**, och räkna upp eller ner med **+1**, **−1** och **+5**.
 - **Nollställ** börjar om.
+- När du följer ett diagram visas det aktuella varvets färg- och masksekvens direkt i panelen med förtydligandet `*upprepa till varvs ände`.
 - Räknaren kan visas som en **notis** så att du kan räkna utan att öppna appen, och du kan välja att hålla **skärmen tänd**.
 - Inställningarna finns i räknarpanelen.
 
 ## 8. Dela och säkerhetskopiera
 
-- **Dela ett projekt som bild eller PDF:** knappen **Dela** på projektet.
+- **Dela ett projekt som bild eller PDF:** knappen **Dela** på projektet ger ett rent fotokort med projektbild i full storlek, projektnamn och statusbricka (**Pågående / Färdig**).
 - **Dela ett mönster med en vän:** **Ta emot mönster** > **Skicka** ger länk eller QR-kod. Vännen skannar koden och får mönstret i sin app.
 - **Flytta mellan enheter:** exportera en **Säkerhetskopia** och läs in den på den andra enheten (se avsnitt 2).
 - Gör gärna en säkerhetskopia innan du avinstallerar appen eller byter telefon. Allt ligger lokalt på enheten.
