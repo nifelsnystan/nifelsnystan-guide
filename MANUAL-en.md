@@ -1,181 +1,191 @@
 # Nifels Nystan – User Guide
 
-*Version 1 (draft). The app is free, needs no account and has no ads. Your projects are stored on your own device.*
+*Version 1.1. The app is free, requires no account, and contains no ads. Your projects are saved locally on your own device.*
 
 ## 1. Getting started
 
-Nifels Nystan is an app for knitters. You can draw and import charts, keep track of projects, read PDF patterns with guide lines, calculate yarn and cost, and count rows.
+Nifels Nystan is an app made for knitters. You can draw and import charts, organize projects, read PDF patterns with marker lines, calculate yarn and cost, and keep track of rows.
 
-**Four tabs** at the top:
+**Four tabs** in the main navigation:
 
 | Tab | What you do there |
 |---|---|
-| **Projects** | Create, open, rename, archive, share and back up projects |
+| **Projects** | Create, select, rename, mark finished, share, and back up projects |
 | **Chart** | Draw and edit knitting charts (grids) in color or with symbols |
-| **Calculator** | Gauge, yarn swap and cost, Yarn chicken, needle size, checklist |
-| **PDF** | Read pattern PDFs, mark where you are and view your chart in the reader |
+| **Row counter** | Track rows, stitches, chart rows, and shaping counters |
+| **PDF** | Read pattern PDFs, mark your place, and view your chart in the reader |
 
-**Also at the top of the app:**
-- **The logo** – tap it to see links to Instagram, Discord and ways to support the development.
-- **The row counter** – a button that opens a counter (see section 7).
-- **The flag** – choose a language. The app is available in Swedish, English, Norwegian, Finnish and Estonian. You choose a language the first time you start the app.
+**At the very top of the app** you will also find:
+- **The logo** – tap it for links to Instagram, Discord, and ways to support development.
+- **The calculator icon** – opens **Calculators** directly (see section 5).
+- **The flag** – choose language. The app is available in Swedish, English, Norwegian, Finnish, and Estonian. You choose your language the first time you open the app.
 
 **Quick start**
 1. Tap **New project** on the Projects tab.
-2. Go to **Chart**, choose a size and start drawing – or **Import chart** from an image or PDF.
-3. Upload the pattern PDF on the **PDF** tab if you want to read it in the app.
-4. Use **Calculator** when you swap yarn or are unsure whether your yarn is enough.
+2. Upload your pattern PDF on the **PDF** tab to read it in the app, or go to **Chart** to draw or import a chart.
+3. Open **Row counter** when you start knitting to track rows, stitches, and chart rows.
+4. Tap the **calculator icon** in the top-right corner whenever you need to check gauge, substitute yarn, or see if your yarn is enough.
 
 ## 2. Projects
 
-The Projects tab shows all your projects.
+The Projects tab shows all of your projects.
 
 - **New project** creates a new, empty project.
-- **List / Gallery** switches between a list with buttons and a picture view.
-- **Active / All** – Active shows only projects that are not archived. The number shows the count.
-- Tap a project to open it.
+- **List / Images** switches between a list with buttons and an image gallery view.
+- **In progress / All** – *In progress* shows only projects not marked as finished. The number shows the count.
+- Tap a project to open it directly in the **PDF** reader.
 
 **Buttons on each project**
 
 | Button | Function |
 |---|---|
-| **Choose cover** | Pick a picture for the project: *Photos and albums* or *Take photo* |
-| **Rename** | The name becomes a field you type in directly |
-| **Details** | Enter information about the project, such as yarn and needle size, and your own notes. A dot on the button shows there is content |
-| **Share** | Share the project as an image or PDF, or via social media. The image carries the app logo |
-| **Archive / Restore** | Moves a finished project out of the Active list. You can restore it any time |
+| **Add photo** | Add more photos to the project's image gallery |
+| **Choose cover** | Pick a cover photo for the project: *Photos and albums* or *Take photo* |
+| **Rename** | Turns the project name into an editable text field |
+| **Notes** | Enter project details such as yarn and needle size, plus your own notes. A dot on the button indicates saved content |
+| **Share** | Creates a share card featuring the project photo in full size, the project name in burgundy, and a status badge (**In progress / Finished**) inside a readable frame. If the project has multiple photos, you can swipe or step (`‹ ›`) between them before sharing or saving |
+| **Finished / Reopen** | Marks a project as finished and moves it out of the *In progress* list. You can reopen it anytime |
 | **Delete** | Deletes the project. Tap twice to confirm |
 
 **Receive pattern** (on the Projects tab) opens the *Share pattern* panel:
-- **Send:** create a link or QR code that a friend can open.
-- **Receive:** scan a QR code or choose an image with a QR code. The pattern is added as a new project.
+- **Send:** generate a link or QR code that a friend can open.
+- **Receive:** scan a QR code or pick an image containing a QR code. The pattern is added as a new project.
 
 **Backup** at the bottom:
-- **Export all** saves all projects, cover images and PDF files in one file.
-- **This project only** saves only the open project.
-- **Import backup** reads a saved file, for example on another phone or computer. If a project already exists, the newest version is kept, so nothing newer is overwritten.
+- **Export all** saves all projects, cover images, and PDF files into one file.
+- **Only this project** saves just the currently open project.
+- **Import backup** loads a saved file, for example on another phone or computer. If a project already exists, the newest version is kept so newer work is never overwritten.
 
 ## 3. Chart
 
-On the Chart tab you draw knitting charts as a picture made of squares, in color or with symbols.
+On the Chart tab you draw knitting charts as a grid of squares, in color or with symbols.
 
-**Size.** Enter the number of columns and rows and tap **Resize**. Squares you have already drawn are kept. Very large charts can be heavy to work with.
+**Size.** Enter the number of columns and rows and tap **Resize**. Existing squares are kept. Very large charts may feel slower to edit.
 
-**Numbering.** Columns are numbered from right to left and rows from bottom to top, just like in ordinary knitting charts.
+**Numbering.** Columns are numbered from right to left and rows from bottom to top, just like standard knitting charts.
 
 **Modes**
-- **Multicolor:** pick a color in the palette and paint by tapping or dragging over the squares.
-- **Texture:** pick a symbol and place it in the squares. The symbols are `/ \ ° V ^ • x Ω ><` plus diagonal lines across 2, 3 and 4 squares. The symbol is centered in the square.
-- **Select:** select an area and work with it (see below).
-- **Move:** drag to move around the chart without painting.
+- **Colorwork:** pick a color from the palette and paint by tapping or dragging across squares.
+- **Structure:** pick from 15 built-in symbols (`/ \ ° V ^ • x Ω ><` plus 2-, 3-, and 4-stitch cables/decreases) or enter your **own custom character or symbol** in the 16th slot (`+`) and place it in the grid. Symbols are centered in each square.
+- **Select:** select an area to work with (see below).
+- **Pan:** drag to move around the chart without painting.
 
-**Colors.** The palette has eight colors. Tap **+** to add more from a color wheel (up to 24 colors). **Edit selected color** changes the selected color everywhere in the chart.
+**Colors.** The palette starts with eight colors. Tap **+** to add more from a color wheel (up to 24 colors). **Change selected color** replaces the selected color across the entire chart.
 
-**Chart key.** Below the chart you see every symbol you have used. Type what each symbol means (max 20 characters). The key is included when you save the chart.
+**Legend.** Below the chart, every symbol you used (including any custom character) is listed. Write what each symbol means (max 20 characters). The legend is included when you save the chart.
 
-**Erase, Undo and Clear.** The eraser empties the square you tap. Undo steps back. **Clear chart** empties everything (tap twice).
+**Erase, Undo, and Clear.** The eraser clears the square you tap. Undo steps backward one action at a time. **Clear chart** clears everything (tap twice).
 
-**Select mode.** Drag over squares to select. Tap a row number or column number to select the whole row or column. You can then fill or empty the selection, copy and paste (tap where the top-left corner should land), mirror, rotate, move, and insert or delete rows and columns.
+**Select mode.** Drag across squares to select them. Tap a row number or column number to select the entire row or column. You can then fill or clear the selection, copy and paste (tap where the top-left corner should go), mirror, rotate, nudge, and insert or delete rows and columns.
 
-**Zoom and Softer colors.** The zoom slider makes squares larger or smaller. **Softer colors** lowers the color strength so the chart is easier on the eyes. The setting is remembered.
+**Zoom and Softer colors.** The zoom slider adjusts square size. **Softer colors** lowers color saturation so the chart is gentler on the eyes. This setting is saved.
 
-**Yarn per color.** Knit a stockinette swatch, weigh it and enter the details. The app calculates how many grams of each color you need. You enter how many times the chart repeats across and up, extra use for colorwork (%) and margin (%).
+**Yarn per color.** Knit a stockinette swatch, weigh it, and enter the values. The app calculates how many grams of each color you need based on horizontal and vertical repeats, extra stranded float allowance (%), and safety margin (%).
 
-**Render.** Shows the chart as if it were knitted. The result can be saved as an image.
+**Render.** Displays the chart as if knitted. The result can be saved as an image.
 
-**Save and open.** **Save as PDF** and **Save as image** give you a page with logo, project name, chart with numbers, chart key and your notes. **Open in reader** shows the chart on the PDF tab so you can use the guide lines.
+**Save and open.** **Save as PDF** and **Save as image** export a page with logo, project name, numbered chart, legend, and your notes. **Open in reader** opens the chart on the PDF tab so you can use the marker lines.
 
-## 4. Import a chart from an image or PDF
+## 4. Import chart from image or PDF
 
-**Import chart** turns a printed or digital chart into a chart in the app.
+With **Import chart** you can convert a printed or digital chart into an editable chart in the app.
 
-1. Choose where the chart is: **Project PDF**, **Choose PDF file**, **Upload image** or **Take photo of book or printout**.
-2. Mark which part of the image is the chart.
-3. Check the result and fix any squares by hand in Chart.
+1. Choose where the chart is located: **Project PDF**, **Choose PDF file**, **Upload image**, or **Take photo of book or printout**.
+2. Crop the exact area containing the chart.
+3. Review the result and touch up any squares by hand in Chart.
 
-**Tips:** photograph from straight above, in good light and with the paper as flat as possible. Shadows and curved pages give worse results.
+**Tip:** take photos straight from above, in good lighting, with the page as flat as possible. Shadows and curved pages reduce accuracy.
 
-There is also a **knitted photo** mode. It tries to interpret the colors in a photo of finished knitting. It is experimental: the result is approximate and usually needs manual fixing.
+There is also a **knitted photo** mode that attempts to read colors from a photo of finished knitting. This is experimental: results are approximate and usually need manual cleanup.
 
-## 5. Calculator
+## 5. Calculators
 
-The Calculator tab has several cards. Your entries are saved in the project.
+Tap the **calculator icon** in the top-right corner to open Calculators. All tools are organized as collapsible cards and your inputs are saved per project.
 
-**Gauge.** Enter the pattern's stitches and rows per 10 cm and your own from the swatch. The app shows how many percent you differ, what that means for the garment and whether to try larger or smaller needles. Wash and dry the swatch before measuring.
+**Gauge.** Enter the pattern's stitches and rows per 10 cm along with your swatch measurements. The app shows your percentage difference, what it means for garment sizing, and whether to try larger or smaller needles. Wash and block your swatch before measuring.
 
-**Measurements to stitches and rows.** Enter the width and height you want in cm to get stitches and rows. **Create a chart from the measurements** makes an empty chart of the right size.
+**Measurements to stitches and rows.** Enter desired width and height in cm to get stitch and row counts. **Create chart from measurements** generates a blank chart in that exact size.
 
-**Yarn swap and cost.**
-1. Fill in the original yarn: amount per pattern (g), meters and grams per skein, and price. The original can have up to three strands.
-2. Add up to four **alternatives** (A–D). Each alternative can be one yarn plus one or two **companion strands**, for example a thinner yarn with mohair.
+**Yarn substitution and cost.**
+1. Enter the original yarn: pattern requirement (g), meters and grams per ball, and price. The original can use up to three strands held together.
+2. Add up to four **alternatives** (A–D). Each alternative can combine a main yarn with one or two **carry-along strands**, such as a lace-weight mohair.
 3. The app calculates:
-   - whether the combination gets about the same **thickness** as the original (based on weight per meter),
-   - how many skeins and grams of each strand you need, with **margin**,
-   - total cost, saving compared with the original and price per 100 m.
-4. **Save comparison as PDF** or **Save as image** saves the result.
+   - whether the combination matches the original **thickness** (based on weight per meter),
+   - how many balls and grams of each strand you need, including **margin**,
+   - total cost, savings compared to the original, and price per 100 m.
+4. **Save comparison as PDF** or **Save as image** exports the breakdown.
 
-Thickness is an estimate. Fluffy yarns such as mohair often look thicker than their weight suggests, so always knit a swatch.
+Thickness is an estimate. Fluffy yarns like mohair often knit up thicker than weight alone suggests, so always knit a swatch.
 
-**Garment calculator.** Helps you work out stitches and rows for a garment. Fill in the fields on the card.
+**Garment calculator.** Helps you calculate stitch and row counts for a garment. Fill in the fields in the card.
 
-**Yarn chicken – is there enough yarn?** Help when you are unsure whether your yarn will last.
-- **Before starting:** compares what the pattern needs with what you have (grams, or meters if the yarn differs).
-- **While knitting:** enter yarn at start, yarn left now and how far you have got (rows, cm or percent). Choose a **shape**: *Straight*, *Growing* (shawl) or *Decreasing* (hat), because yarn use per row changes with the shape.
-The answer is shown as green (enough), yellow (only just) or red (not enough) with tips.
+**Yarn chicken – is there enough yarn?** Help when you are unsure if your yarn will last.
+- **Before starting:** compare what the pattern requires against what you have (in grams, or in meters if substituting yarn).
+- **While knitting:** enter starting yarn weight, remaining yarn weight, and progress (rows, cm, or percent). Choose **shape**: *Straight*, *Growing* (shawl), or *Decreasing* (hat), since yarn usage per row changes with shape.
+- **Play (🧶 Play):** Opens the *Yarn Chicken* mini-game so you can test your nerves during a knitting break.
 
-**Needle size.** Enter mm to get the nearest US size.
+The calculator result shows green (enough), yellow (close), or red (not enough) with tips.
 
-**Yarn swap checklist.** Tick off the points: swatch, fibers, strands, meters and margin, total price. The ticks are saved per project.
+**Needle size.** Enter mm to see the closest US needle size.
 
-**Increase / Decrease Calculator.** Helps you distribute increases and decreases evenly without stitches bunching up at the end.
-- **Single row:** Enter your current stitch count and how many stitches to increase (`+`) or decrease (`−`). The app calculates a balanced distribution across the entire row.
-- **Multiple rows:** Enter the total number of stitches to increase or decrease, over how many rows it should happen, and whether shaping occurs on both sides (2 sts per time) or one side (1 st per time).
-- **Create counter from this:** When shaping over multiple rows, you can add a secondary shaping counter directly inside your active project's row counter (`+`), which counts down to the next shaping row and chimes and flashes whenever it is time.
+**Yarn substitution checklist.** Check off key steps: swatch, fiber content, strands, yardage and margin, total price. Checkboxes are saved per project.
 
+**Increase / decrease calculator.** Helps you space increases or decreases evenly so stitches never bunch up.
+- **On a single row:** Enter your current stitch count and how many stitches to increase (`+`) or decrease (`−`). The app calculates a balanced distribution across the row.
+- **Over multiple rows:** Enter total stitches to increase or decrease, over how many rows, and whether shaping happens at both edges (2 sts per shaping row) or one edge (1 st per shaping row).
+- **Create counter from this:** For multi-row shaping, create a dedicated shaping counter directly in your project's row counter (`+`) that counts down to the next shaping row and chimes and flashes when it is time.
 
-## 6. The PDF reader
+**Tape measure & gauge ruler.** Measure knitting and needles directly on screen at true physical scale:
+- **Calibrate:** Calibrate your screen once by holding a standard **bank card (`85.6 × 54.0 mm`)** or a **4×2 LEGO brick (`31.8 × 15.8 mm`)** against the screen and adjusting the slider until the box matches. Saved per device.
+- **Tape measure:** Measure in **cm** or **inches** using two draggable markers (**A** and **B**) showing the exact distance between them.
+- **Gauge:** Displays a **10 cm** or **5 cm** measuring frame on screen. Enter how many stitches and rows you count inside the frame and tap **Use in project gauge** to transfer the values directly.
+- **Needle sizer:** Place an unmarked needle directly against the on-screen circle and adjust the slider until it matches (`2.0–10.0 mm` plus US size).
 
-On the PDF tab you read the pattern PDF. Each project can have its own PDF.
+## 6. PDF reader
+
+On the PDF tab you read your pattern PDF. Each project can have its own PDF.
 
 - **Upload PDF** / **Replace PDF** / **Remove PDF**.
-- **Page thumbnails** at the top – tap a page to jump there. The arrows ‹ › turn pages.
-- **Zoom:** the − and + buttons, and the number in the middle resets to 100 %. In fullscreen you can also pinch with two fingers.
-- **Fullscreen** gives more room. Tap **✕ Close** to leave, and **Hide tools** for even more space.
-- **Lines:** a yellow vertical and a burgundy horizontal guide line with small yarn balls as handles. Drag them to mark where you are. The lines remember their position per page. **Lines** turns them on and off and **Softer lines** makes them fainter.
-- **Softer colors** lowers the color strength of the page or chart.
-- **My chart** (the switch at the top) shows the project's chart in the reader. There you can also save it as PDF or image.
+- **Page thumbnails** at the top – tap a page to jump straight to it with the full page visible. Use ‹ › to flip pages.
+- **Zoom:** − and + buttons, and tapping the percentage resets to 100%. In fullscreen you can also pinch with two fingers.
+- **Show tools / Hide tools:** Tools are hidden by default to maximize reading space. Tap **Show tools** to reveal marker lines, color softening, and export options.
+- **Fullscreen** gives even more room. Tap **✕ Close** to exit.
+- **Lines:** a yellow vertical and a burgundy horizontal marker line with small yarn-ball handles. Drag them to mark your place. Lines remember their position per page. **Lines** toggles them on/off and **Softer lines** makes them subtler.
+- **Softer colors** reduces contrast on the page or chart.
+- **My chart** (the toggle at the top) displays your project chart inside the reader, where you can also save it as PDF or image.
 
-## 7. The row counter
+## 7. Row counter
 
-The **Row counter** button at the top opens a counter that you can use in any project.
-- Count up or down with **+1**, **−1** and **+5**.
-- **Reset** starts over.
-- The counter can be shown as a **notification** so you can count without opening the app, and you can choose to keep the **screen on**.
-- The settings are in the counter panel.
+The **Row counter** tab in the main menu opens a counter you can use across all projects.
+- Switch between **Rows** and **Stitches**, and count up or down with **+1**, **−1**, and **+5**.
+- **Reset** starts back at zero.
+- When following a chart, the current row's color and stitch sequence appears right inside the panel with the reminder `*repeat to end of row`.
+- The counter can be shown as a **notification** so you can count without opening the app, and you can keep the **screen awake**.
+- Settings are located inside the counter panel.
 
-## 8. Sharing and backup
+## 8. Share and backup
 
-- **Share a project as an image or PDF:** the **Share** button on the project.
-- **Share a pattern with a friend:** **Receive pattern** > **Send** gives a link or QR code. Your friend scans the code and gets the pattern in their app.
+- **Share a project as an image or PDF:** the **Share** button on a project creates a clean photo card with your project image in full size, project name, and status badge (**In progress / Finished**).
+- **Share a pattern with a friend:** **Receive pattern** > **Send** generates a link or QR code. Your friend scans the code to import the pattern into their app.
 - **Move between devices:** export a **Backup** and import it on the other device (see section 2).
-- Make a backup before you uninstall the app or change phone. Everything is stored locally on the device.
+- Always make a backup before uninstalling the app or switching phones. All data is stored locally on your device.
 
-## 9. Frequently asked questions
+## 9. FAQ
 
-**Where are my projects stored?** On your device, not on a server. If you uninstall the app they disappear. Make a backup.
+**Where are my projects saved?** Locally on your device, not on a server. Uninstalling the app deletes them, so make regular backups.
 
-**Can I change phone?** Yes. Export a backup, send the file to the new device and choose **Import backup**.
+**Can I switch phones?** Yes. Export a backup, send the file to your new device, and choose **Import backup**.
 
-**Why are the columns numbered from the right?** That is how knitting charts are numbered, because you knit right-side rows from right to left.
+**Why are chart columns numbered from right to left?** That is standard for knitting charts since right-side rows are worked from right to left.
 
-**Does the app need internet?** Most things work offline. The PDF reader and PDF export load their libraries from the internet, so they need a connection.
+**Does the app require internet?** Most features work offline. The PDF reader and PDF export load libraries from the internet and require a connection.
 
-**How do I change language?** Tap the flag at the top.
+**How do I change language?** Tap the flag icon at the top.
 
-**Does the app cost anything?** No. The app is free and always will be. If you want to support the development there are voluntary contributions, see the logo.
+**Does the app cost anything?** No. The app is free and always will be. Voluntary contributions are available via the logo menu if you want to support development.
 
-**Something does not work, or you have an idea?** Get in touch on Instagram (@nifelsnystan) or in the Discord group. The links appear when you tap the logo.
+**Something isn't working or you have an idea?** Reach out on Instagram (@nifelsnystan) or join the Discord community. Links are available when you tap the logo.
 
 ## 10. About the app
 
-Nifels Nystan is made for knitters and keeps growing based on your feedback. This guide is a living document and improves as the app develops.
+Nifels Nystan is built for knitters and continues to grow from your feedback. This user guide is a living document updated alongside the app.
