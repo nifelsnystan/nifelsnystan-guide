@@ -13,3 +13,6 @@
 **Kostar appen något?** Nej. Appen är gratis och kommer alltid att vara det. Vill du stödja utvecklingen finns frivilliga bidrag, se logotypen.
 
 **Något fungerar inte eller du har en idé?** Hör av dig på Instagram (@nifelsnystan) eller i Discord-gruppen. Länkarna finns när du trycker på logotypen.
+
+---
+[← Tillbaka till översikten](README.md) · [Hela handboken i en fil](../../MANUAL-sv.md)

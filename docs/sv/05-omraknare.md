@@ -1,6 +1,6 @@
 ## 5. Omräknare
 
-Fliken Omräknare har flera kort. Dina inmatningar sparas i projektet.
+Tryck på **kalkylatorikonen** uppe till höger för att öppna Omräknare. Alla verktyg ligger som hopfällbara kort och dina inmatningar sparas i projektet.
 
 **Stickfasthet.** Skriv in mönstrets maskor och varv per 10 cm och dina egna från provlappen. Appen visar hur många procent du avviker, vad det betyder för plagget och om du bör prova större eller mindre stickor. Tvätta och torka provlappen innan du mäter.
 
@@ -22,7 +22,9 @@ Tjockleken är en uppskattning. Fluffiga garn som mohair ser ofta tjockare ut ä
 **Yarn chicken – räcker garnet?** Hjälp när du är osäker på om garnet räcker.
 - **Före start:** jämför vad mönstret kräver med det du har (gram, eller meter om garnet skiljer sig).
 - **Under stickning:** fyll in garn vid start, garn kvar nu och hur långt du kommit (varv, cm eller procent). Välj **form**: *Rakt*, *Växer* (sjal) eller *Avtar* (mössa), eftersom åtgången per varv ändras med formen.
-Svaret visas som grönt (räcker), gult (knappt) eller rött (räcker inte) med tips.
+- **Spela (🧶 Spela):** Öppnar minispelet *Yarn Chicken* där du kan testa nerverna i en paus från stickningen.
+
+Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räcker inte) med tips.
 
 **Stickstorlek.** Skriv mm och få närmaste US-storlek.
 
@@ -33,3 +35,11 @@ Svaret visas som grönt (räcker), gult (knappt) eller rött (räcker inte) med 
 - **Över flera varv:** Fyll i totalt antal maskor att öka eller minska, över hur många varv det ska ske samt om ändringen görs i båda sidor (2 m per gång) eller i ena sidan (1 m per gång).
 - **Skapa räknare av detta:** Vid fördelning över flera varv kan du skapa en extra formningsräknare direkt i projektets varvräknare (`+`), som räknar ner till nästa ändring och ger ifrån sig ett pling och blinkar varje gång det är dags.
 
+**Måttband & stickfasthetslinjal.** Mät stickning och stickor direkt mot skärmen i verklig skala:
+- **Kalibrera:** Kalibrera skärmen en gång genom att lägga ett vanligt **bankkort (`85,6 × 54,0 mm`)** eller en **4×2 LEGO-bit (`31,8 × 15,8 mm`)** mot skärmen och dra reglaget tills rutan matchar exakt. Inställningen sparas på enheten.
+- **Måttband:** Mät i **cm** eller **inch** med två flyttbara markörer (**A** och **B**) som visar exakt avstånd emellan.
+- **Stickfasthet:** Visar en mätram på **10 cm** eller **5 cm** mot skärmen. Fyll i hur många maskor och varv du räknar innanför ramen och tryck **Använd i projektets stickfasthet** för att föra över värdena direkt.
+- **Stickmätare:** Lägg en omärkt sticka direkt mot cirkeln på skärmen och dra reglaget tills cirkeln matchar stickans tjocklek (`2,0–10,0 mm` samt US-storlek).
+
+---
+[← Tillbaka till översikten](README.md) · [Hela handboken i en fil](../../MANUAL-sv.md)

@@ -1,35 +1,45 @@
-## 5. Calculator
+## 5. Calculators
 
-The Calculator tab has several cards. Your entries are saved in the project.
+Tap the **calculator icon** in the top-right corner to open Calculators. All tools are organized as collapsible cards and your inputs are saved per project.
 
-**Gauge.** Enter the pattern's stitches and rows per 10 cm and your own from the swatch. The app shows how many percent you differ, what that means for the garment and whether to try larger or smaller needles. Wash and dry the swatch before measuring.
+**Gauge.** Enter the pattern's stitches and rows per 10 cm along with your swatch measurements. The app shows your percentage difference, what it means for garment sizing, and whether to try larger or smaller needles. Wash and block your swatch before measuring.
 
-**Measurements to stitches and rows.** Enter the width and height you want in cm to get stitches and rows. **Create a chart from the measurements** makes an empty chart of the right size.
+**Measurements to stitches and rows.** Enter desired width and height in cm to get stitch and row counts. **Create chart from measurements** generates a blank chart in that exact size.
 
-**Yarn swap and cost.**
-1. Fill in the original yarn: amount per pattern (g), meters and grams per skein, and price. The original can have up to three strands.
-2. Add up to four **alternatives** (A–D). Each alternative can be one yarn plus one or two **companion strands**, for example a thinner yarn with mohair.
+**Yarn substitution and cost.**
+1. Enter the original yarn: pattern requirement (g), meters and grams per ball, and price. The original can use up to three strands held together.
+2. Add up to four **alternatives** (A–D). Each alternative can combine a main yarn with one or two **carry-along strands**, such as a lace-weight mohair.
 3. The app calculates:
-   - whether the combination gets about the same **thickness** as the original (based on weight per meter),
-   - how many skeins and grams of each strand you need, with **margin**,
-   - total cost, saving compared with the original and price per 100 m.
-4. **Save comparison as PDF** or **Save as image** saves the result.
+   - whether the combination matches the original **thickness** (based on weight per meter),
+   - how many balls and grams of each strand you need, including **margin**,
+   - total cost, savings compared to the original, and price per 100 m.
+4. **Save comparison as PDF** or **Save as image** exports the breakdown.
 
-Thickness is an estimate. Fluffy yarns such as mohair often look thicker than their weight suggests, so always knit a swatch.
+Thickness is an estimate. Fluffy yarns like mohair often knit up thicker than weight alone suggests, so always knit a swatch.
 
-**Garment calculator.** Helps you work out stitches and rows for a garment. Fill in the fields on the card.
+**Garment calculator.** Helps you calculate stitch and row counts for a garment. Fill in the fields in the card.
 
-**Yarn chicken – is there enough yarn?** Help when you are unsure whether your yarn will last.
-- **Before starting:** compares what the pattern needs with what you have (grams, or meters if the yarn differs).
-- **While knitting:** enter yarn at start, yarn left now and how far you have got (rows, cm or percent). Choose a **shape**: *Straight*, *Growing* (shawl) or *Decreasing* (hat), because yarn use per row changes with the shape.
-The answer is shown as green (enough), yellow (only just) or red (not enough) with tips.
+**Yarn chicken – is there enough yarn?** Help when you are unsure if your yarn will last.
+- **Before starting:** compare what the pattern requires against what you have (in grams, or in meters if substituting yarn).
+- **While knitting:** enter starting yarn weight, remaining yarn weight, and progress (rows, cm, or percent). Choose **shape**: *Straight*, *Growing* (shawl), or *Decreasing* (hat), since yarn usage per row changes with shape.
+- **Play (🧶 Play):** Opens the *Yarn Chicken* mini-game so you can test your nerves during a knitting break.
 
-**Needle size.** Enter mm to get the nearest US size.
+The calculator result shows green (enough), yellow (close), or red (not enough) with tips.
 
-**Yarn swap checklist.** Tick off the points: swatch, fibers, strands, meters and margin, total price. The ticks are saved per project.
+**Needle size.** Enter mm to see the closest US needle size.
 
-**Increase / Decrease Calculator.** Helps you distribute increases and decreases evenly without stitches bunching up at the end.
-- **Single row:** Enter your current stitch count and how many stitches to increase (`+`) or decrease (`−`). The app calculates a balanced distribution across the entire row.
-- **Multiple rows:** Enter the total number of stitches to increase or decrease, over how many rows it should happen, and whether shaping occurs on both sides (2 sts per time) or one side (1 st per time).
-- **Create counter from this:** When shaping over multiple rows, you can add a secondary shaping counter directly inside your active project's row counter (`+`), which counts down to the next shaping row and chimes and flashes whenever it is time.
+**Yarn substitution checklist.** Check off key steps: swatch, fiber content, strands, yardage and margin, total price. Checkboxes are saved per project.
 
+**Increase / decrease calculator.** Helps you space increases or decreases evenly so stitches never bunch up.
+- **On a single row:** Enter your current stitch count and how many stitches to increase (`+`) or decrease (`−`). The app calculates a balanced distribution across the row.
+- **Over multiple rows:** Enter total stitches to increase or decrease, over how many rows, and whether shaping happens at both edges (2 sts per shaping row) or one edge (1 st per shaping row).
+- **Create counter from this:** For multi-row shaping, create a dedicated shaping counter directly in your project's row counter (`+`) that counts down to the next shaping row and chimes and flashes when it is time.
+
+**Tape measure & gauge ruler.** Measure knitting and needles directly on screen at true physical scale:
+- **Calibrate:** Calibrate your screen once by holding a standard **bank card (`85.6 × 54.0 mm`)** or a **4×2 LEGO brick (`31.8 × 15.8 mm`)** against the screen and adjusting the slider until the box matches. Saved per device.
+- **Tape measure:** Measure in **cm** or **inches** using two draggable markers (**A** and **B**) showing the exact distance between them.
+- **Gauge:** Displays a **10 cm** or **5 cm** measuring frame on screen. Enter how many stitches and rows you count inside the frame and tap **Use in project gauge** to transfer the values directly.
+- **Needle sizer:** Place an unmarked needle directly against the on-screen circle and adjust the slider until it matches (`2.0–10.0 mm` plus US size).
+
+---
+[← Back to overview](README.md) · [Whole guide in one file](../../MANUAL-en.md)

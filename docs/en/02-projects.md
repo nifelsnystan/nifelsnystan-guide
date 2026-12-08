@@ -1,28 +1,32 @@
 ## 2. Projects
 
-The Projects tab shows all your projects.
+The Projects tab shows all of your projects.
 
 - **New project** creates a new, empty project.
-- **List / Gallery** switches between a list with buttons and a picture view.
-- **Active / All** – Active shows only projects that are not archived. The number shows the count.
-- Tap a project to open it.
+- **List / Images** switches between a list with buttons and an image gallery view.
+- **In progress / All** – *In progress* shows only projects not marked as finished. The number shows the count.
+- Tap a project to open it directly in the **PDF** reader.
 
 **Buttons on each project**
 
 | Button | Function |
 |---|---|
-| **Choose cover** | Pick a picture for the project: *Photos and albums* or *Take photo* |
-| **Rename** | The name becomes a field you type in directly |
-| **Details** | Enter information about the project, such as yarn and needle size, and your own notes. A dot on the button shows there is content |
-| **Share** | Share the project as an image or PDF, or via social media. The image carries the app logo |
-| **Archive / Restore** | Moves a finished project out of the Active list. You can restore it any time |
+| **Add photo** | Add more photos to the project's image gallery |
+| **Choose cover** | Pick a cover photo for the project: *Photos and albums* or *Take photo* |
+| **Rename** | Turns the project name into an editable text field |
+| **Notes** | Enter project details such as yarn and needle size, plus your own notes. A dot on the button indicates saved content |
+| **Share** | Creates a share card featuring the project photo in full size, the project name in burgundy, and a status badge (**In progress / Finished**) inside a readable frame. If the project has multiple photos, you can swipe or step (`‹ ›`) between them before sharing or saving |
+| **Finished / Reopen** | Marks a project as finished and moves it out of the *In progress* list. You can reopen it anytime |
 | **Delete** | Deletes the project. Tap twice to confirm |
 
 **Receive pattern** (on the Projects tab) opens the *Share pattern* panel:
-- **Send:** create a link or QR code that a friend can open.
-- **Receive:** scan a QR code or choose an image with a QR code. The pattern is added as a new project.
+- **Send:** generate a link or QR code that a friend can open.
+- **Receive:** scan a QR code or pick an image containing a QR code. The pattern is added as a new project.
 
 **Backup** at the bottom:
-- **Export all** saves all projects, cover images and PDF files in one file.
-- **This project only** saves only the open project.
-- **Import backup** reads a saved file, for example on another phone or computer. If a project already exists, the newest version is kept, so nothing newer is overwritten.
+- **Export all** saves all projects, cover images, and PDF files into one file.
+- **Only this project** saves just the currently open project.
+- **Import backup** loads a saved file, for example on another phone or computer. If a project already exists, the newest version is kept so newer work is never overwritten.
+
+---
+[← Back to overview](README.md) · [Whole guide in one file](../../MANUAL-en.md)

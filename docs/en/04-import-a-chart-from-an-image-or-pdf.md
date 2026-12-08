@@ -1,11 +1,14 @@
-## 4. Import a chart from an image or PDF
+## 4. Import chart from image or PDF
 
-**Import chart** turns a printed or digital chart into a chart in the app.
+With **Import chart** you can convert a printed or digital chart into an editable chart in the app.
 
-1. Choose where the chart is: **Project PDF**, **Choose PDF file**, **Upload image** or **Take photo of book or printout**.
-2. Mark which part of the image is the chart.
-3. Check the result and fix any squares by hand in Chart.
+1. Choose where the chart is located: **Project PDF**, **Choose PDF file**, **Upload image**, or **Take photo of book or printout**.
+2. Crop the exact area containing the chart.
+3. Review the result and touch up any squares by hand in Chart.
 
-**Tips:** photograph from straight above, in good light and with the paper as flat as possible. Shadows and curved pages give worse results.
+**Tip:** take photos straight from above, in good lighting, with the page as flat as possible. Shadows and curved pages reduce accuracy.
 
-There is also a **knitted photo** mode. It tries to interpret the colors in a photo of finished knitting. It is experimental: the result is approximate and usually needs manual fixing.
+There is also a **knitted photo** mode that attempts to read colors from a photo of finished knitting. This is experimental: results are approximate and usually need manual cleanup.
+
+---
+[← Back to overview](README.md) · [Whole guide in one file](../../MANUAL-en.md)

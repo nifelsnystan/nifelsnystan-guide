@@ -8,13 +8,13 @@ På fliken Diagram ritar du stickdiagram som en bild av rutor, i färg eller med
 
 **Lägen**
 - **Flerfärg:** välj en färg i paletten och måla genom att trycka eller dra över rutorna.
-- **Struktur:** välj en symbol och placera den i rutorna. Symbolerna är `/ \ ° V ^ • x Ω ><` samt snedstreck över 2, 3 och 4 rutor. Symbolen hamnar centrerad i rutan.
+- **Struktur:** välj bland 15 färdiga symboler (`/ \ ° V ^ • x Ω ><` samt snedstreck över 2, 3 och 4 rutor) eller skriv in ett **eget valfritt tecken eller symbol** i den 16:e rutan (`+`) och placera det i rutorna. Symbolen hamnar centrerad i rutan.
 - **Markera:** markera ett område och arbeta med det (se nedan).
 - **Flytta:** dra för att flytta dig i diagrammet utan att måla.
 
 **Färger.** Paletten har åtta färger. Tryck på **+** för att lägga till fler från ett färghjul (upp till 24 färger). **Ändra vald färg** byter färg på den valda färgen i hela diagrammet.
 
-**Teckenförklaring.** Under diagrammet visas alla symboler du använt. Skriv vad varje symbol betyder (max 20 tecken). Teckenförklaringen följer med när du sparar diagrammet.
+**Teckenförklaring.** Under diagrammet visas alla symboler du använt (inklusive eventuellt eget tecken). Skriv vad varje symbol betyder (max 20 tecken). Teckenförklaringen följer med när du sparar diagrammet.
 
 **Sudda, Ångra och Töm.** Suddgummit tömmer rutan du trycker på. Ångra backar steg för steg. **Töm diagram** tömmer allt (tryck två gånger).
 
@@ -27,3 +27,6 @@ På fliken Diagram ritar du stickdiagram som en bild av rutor, i färg eller med
 **Rendera.** Visar diagrammet som om det var stickat. Resultatet kan sparas som bild.
 
 **Spara och öppna.** **Spara som PDF** och **Spara som bild** ger en sida med logotyp, projektnamn, diagram med siffror, teckenförklaring och dina anteckningar. **Öppna i läsaren** visar diagrammet på fliken PDF så att du kan använda markeringslinjerna.
+
+---
+[← Tillbaka till översikten](README.md) · [Hela handboken i en fil](../../MANUAL-sv.md)
