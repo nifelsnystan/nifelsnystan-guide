@@ -41,5 +41,16 @@ Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räc
 - **Stickfasthet:** Visar en mätram på **10 cm** eller **5 cm** mot skärmen. Fyll i hur många maskor och varv du räknar innanför ramen och tryck **Använd i projektets stickfasthet** för att föra över värdena direkt.
 - **Stickmätare:** Lägg en omärkt sticka direkt mot cirkeln på skärmen och dra reglaget tills cirkeln matchar stickans tjocklek (`2,0–10,0 mm` samt US-storlek).
 
+**Min garnstash (restgarner).** Spara dina restnystan med färg, namn, vikt i gram, garntjocklek (*Lace*, *Fingering*, *Sport*, *DK*, *Worsted/Aran*, *Bulky*) samt uppgifter från banderollen (`m` och `g`). Appen räknar automatiskt ut hur många meter varje nystan motsvarar och låter dig justera vikten med `−10g` och `+10g` efter hand som du stickar. Dina sparade nystan dyker också upp som snabbknappar direkt inne i randgeneratorn.
+
+**Färgbytes- & randgenerator.** Planera ränder med 2–6 garnfärger (hämtade från din garnstash, från projektets diagram eller valda fritt) i fyra lägen:
+- **Klassiska:** ange exakt antal varv per färg som upprepas över hela arbetet.
+- **Slumpade:** ange minsta och största randhöjd och tryck **Slumpa ny variant** tills du hittar en rytm du gillar.
+- **Fibonacci:** bygger harmoniska ränder efter Fibonaccis talföljd (`1, 1, 2, 3, 5, 8, 13...` varv).
+- **Restgarn:** fördelar ränderna i proportion till hur många meter du har av varje färg (med **Slumpa ny variant**) så att alla nystan tar slut samtidigt.
+
+Välj vad du ska sticka (*Strumpa*, *Mössa*, *Halsduk*, *Tröja*, *Pläd* eller *Valfritt*) samt bredd och varv per 10 cm för att se randningens storlek i cm och om garnet räcker (`✅` / `⚠️`). Med ett tryck kan du sedan skicka randningen rakt in i projektets **Diagram**, öppna den i **Varvräknaren** eller spara förhandsgranskningen som bild.
+
+
 ---
 [← Tillbaka till översikten](README.md) · [Hela handboken i en fil](../../MANUAL-sv.md)
