@@ -141,6 +141,17 @@ The calculator result shows green (enough), yellow (close), or red (not enough) 
 - **Gauge:** Displays a **10 cm** or **5 cm** measuring frame on screen. Enter how many stitches and rows you count inside the frame and tap **Use in project gauge** to transfer the values directly.
 - **Needle sizer:** Place an unmarked needle directly against the on-screen circle and adjust the slider until it matches (`2.0–10.0 mm` plus US size).
 
+**My yarn stash (leftovers).** Save your leftover skeins with color, name, weight in grams, yarn weight (*Lace*, *Fingering*, *Sport*, *DK*, *Worsted/Aran*, *Bulky*), and label length (`m` and `g`). The app automatically estimates the remaining length in meters and lets you adjust the weight with `−10g` and `+10g` as you knit. Your saved skeins also appear as quick-pick buttons inside the stripe generator.
+
+**Color change & stripe generator.** Design stripes with 2–6 yarn colors (loaded from your stash, from your project's chart, or picked freely) in four modes:
+- **Classic:** enter the exact number of rows per color to repeat across the piece.
+- **Random:** set minimum and maximum stripe height and tap **Roll new variation** until you find a rhythm you like.
+- **Fibonacci:** builds organic stripes following the Fibonacci sequence (`1, 1, 2, 3, 5, 8, 13...` rows).
+- **Leftovers:** distributes stripes proportionally to the remaining meters of each color (with **Roll new variation**) so all skeins run out at the same time.
+
+Choose what you are knitting (*Sock*, *Hat*, *Scarf*, *Sweater*, *Blanket*, or *Custom*) along with width and rows per 10 cm to see the finished size in cm and whether your yarn is enough (`✅` / `⚠️`). With one tap you can send the stripe pattern straight to your project's **Chart**, open it in the **Row counter**, or save the preview as an image.
+
+
 ## 6. PDF reader
 
 On the PDF tab you read your pattern PDF. Each project can have its own PDF.
