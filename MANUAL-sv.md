@@ -34,6 +34,10 @@ Fliken Projekt visar alla dina projekt.
 - **Lista / Bilder** växlar mellan en lista med knappar och en bildvy.
 - **Pågående / Alla** – Pågående visar bara projekt som inte är markerade som färdiga. Siffran visar antalet.
 - Tryck på ett projekt för att öppna det direkt i **PDF**-läsaren.
+### Färdiga projekt (per år & månad)
+När du har markerat ett projekt som färdigt (via `⋮` → **Färdig**) hamnar det under fliken **Färdiga**.
+* **Automatisk årssortering:** Dina avslutade projekt grupperas automatiskt efter det årtal de markerades som färdiga (nyaste överst).
+* **Visa per månad:** Tryck på **`⋮`** bredvid ett årtal och slå på **Visa per månad** om du vill dela upp projekten månadsvis. Månader utan färdiga projekt döljs automatiskt.
 
 **Knappar på varje projekt**
 
