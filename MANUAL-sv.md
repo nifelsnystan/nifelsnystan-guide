@@ -5,6 +5,12 @@
 ## 1. Kom igång
 
 Nifels Nystan är en app för dig som stickar. Du kan rita och läsa in diagram, hålla ordning på projekt, läsa PDF-mönster med hjälp av markeringslinjer, räkna garn och kostnad och hålla koll på varven.
+### 📱 Har du iPhone eller iPad? Lägg appen på hemskärmen
+Du behöver inte hämta något i App Store – lägg bara till webbappen på din hemskärm via **Safari** så fungerar den precis som en vanlig app (även offline):
+1. Öppna **Safari** och gå till **nifelsnystan.github.io/app/** *(eller tryck på **Öppna i webbläsaren** på hemsidan)*.
+2. Tryck på **Dela-knappen** längst ner i mitten (fyrkanten med en pil uppåt).
+3. Bläddra ner och välj **Lägg till på hemskärmen**.
+4. Tryck på **Lägg till** uppe till höger.
 
 **Fyra flikar** i huvudmenyn:
 
@@ -32,7 +38,7 @@ Fliken Projekt visar alla dina projekt.
 
 - **Nytt projekt** skapar ett nytt, tomt projekt.
 - **Lista / Bilder** växlar mellan en lista med knappar och en bildvy.
-- **Pågående / Alla** – Pågående visar bara projekt som inte är markerade som färdiga. Siffran visar antalet.
+- **Pågående / Färdiga / Alla** – Pågående visar bara projekt som inte är markerade som färdiga. Siffran visar antalet.
 - Tryck på ett projekt för att öppna det direkt i **PDF**-läsaren.
 ### Färdiga projekt (per år & månad)
 När du har markerat ett projekt som färdigt (via `⋮` → **Färdig**) hamnar det under fliken **Färdiga**.
