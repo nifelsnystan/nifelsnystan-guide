@@ -96,6 +96,8 @@ På fliken Diagram ritar du stickdiagram som en bild av rutor, i färg eller med
 
 **Spara och öppna.** **Spara som PDF** och **Spara som bild** ger en sida med logotyp, projektnamn, diagram med siffror, teckenförklaring och dina anteckningar. **Öppna i läsaren** visar diagrammet på fliken PDF så att du kan använda markeringslinjerna.
 
+**Flera diagram per projekt.** Ett projekt kan innehålla flera separata diagram (till exempel ett för bård, ett för ok och ett för ärm). Via diagrammenyn och knapparna för diagramhantering växlar du mellan projektets diagram, lägger till nya och hanterar dem var för sig utan att skriva över de andra.
+
 ## 4. Läs in diagram från bild eller PDF
 
 Med **Läs in diagram** kan du göra om ett tryckt eller digitalt diagram till ett diagram i appen.
@@ -132,7 +134,8 @@ Tjockleken är en uppskattning. Fluffiga garn som mohair ser ofta tjockare ut ä
 **Yarn chicken – räcker garnet?** Hjälp när du är osäker på om garnet räcker.
 - **Före start:** jämför vad mönstret kräver med det du har (gram, eller meter om garnet skiljer sig).
 - **Under stickning:** fyll in garn vid start, garn kvar nu och hur långt du kommit (varv, cm eller procent). Välj **form**: *Rakt*, *Växer* (sjal) eller *Avtar* (mössa), eftersom åtgången per varv ändras med formen.
-- **Spela (🧶 Spela):** Öppnar minispelet *Yarn Chicken* där du kan testa nerverna i en paus från stickningen.
+- **Spela:** Längst ner i kortet finns raden **Yarn chicken** med knappen **Spela**, som öppnar minispelet med musik inspirerad av *Chicken Dance*.
+
 
 Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räcker inte) med tips.
 
@@ -142,6 +145,8 @@ Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räc
 
 **Öknings-/minskningsräknare.** Hjälper dig att fördela ökningar och minskningar jämnt utan att maskorna klumpar ihop sig.
 - **På ett varv:** Fyll i nuvarande maskantal och hur många maskor du vill öka (`+`) eller minska (`−`). Appen räknar ut en balanserad fördelning över hela varvet.
+- **Tappad maska (Spela):** Längst ner i kortet finns knappen **Spela** för minispelet *Tappad maska*. Tryck när den spetsiga trästickan är inne i den gyllene ringen för att rädda maskan uppåt. Stickan vänder håll vid varje träff, en miss backar 1 maska och från **nivå 4** tickar 1 maska nedåt av sig själv om du väntar för länge (5,0 sekunder på nivå 4, minus 0,45 sekunder per nivå ner till lägst 2,2 sekunder). Musiken har skräckfilmstema och rekordet sparas lokalt.
+
 - **Över flera varv:** Fyll i totalt antal maskor att öka eller minska, över hur många varv det ska ske samt om ändringen görs i båda sidor (2 m per gång) eller i ena sidan (1 m per gång).
 - **Skapa räknare av detta:** Vid fördelning över flera varv kan du skapa en extra formningsräknare direkt i projektets varvräknare (`+`), som räknar ner till nästa ändring och ger ifrån sig ett pling och blinkar varje gång det är dags.
 
@@ -152,6 +157,7 @@ Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räc
 - **Stickmätare:** Lägg en omärkt sticka direkt mot cirkeln på skärmen och dra reglaget tills cirkeln matchar stickans tjocklek (`2,0–10,0 mm` samt US-storlek).
 
 **Min garnstash (restgarner).** Spara dina restnystan med färg, namn, vikt i gram, garntjocklek (*Lace*, *Fingering*, *Sport*, *DK*, *Worsted/Aran*, *Bulky*) samt uppgifter från banderollen (`m` och `g`). Appen räknar automatiskt ut hur många meter varje nystan motsvarar och låter dig justera vikten med `−10g` och `+10g` efter hand som du stickar. Dina sparade nystan dyker också upp som snabbknappar direkt inne i randgeneratorn.
+Längst ner i kortet finns raden **Red ut härvan** med knappen **Spela**. Dra nystanen tills inga trådar korsar varandra – har du minst två garner sparade i stashen hämtas färgerna direkt därifrån. Musiken går i en skev 7-taktsloop och rekordet sparas lokalt. Alla tre minispelen öppnas i samma helskärmsvy med appens logga på startskärmen, stöd för ljust och mörkt läge, 13 språk, tillbaka-pil (`←`), omstart (`↻`) och gemensam ljudknapp (`🔊` / `🔇`).
 
 **Färgbytes- & randgenerator.** Planera ränder med 2–6 garnfärger (hämtade från din garnstash, från projektets diagram eller valda fritt) i fyra lägen:
 - **Klassiska:** ange exakt antal varv per färg som upprepas över hela arbetet.
@@ -173,6 +179,7 @@ På fliken PDF läser du mönstrets PDF. Varje projekt kan ha en egen PDF.
 - **Linjer:** en gul lodrät och en vinröd vågrät markeringslinje med små nystan som handtag. Dra dem för att markera var du är. Linjerna minns sin plats per sida. **Linjer** slår på och av dem och **Mjukare linjer** gör dem svagare.
 - **Mjukare färger** sänker färgstyrkan på sidan eller diagrammet.
 - **Mitt diagram** (växlaren högst upp) visar projektets diagram i läsaren. Där kan du också spara det som PDF eller bild.
+- **Hämta från Ravelry-bibliotek:** När du hämtar ett mönster från ditt Ravelry-bibliotek visas samtliga filer under `volume_attachments` (till exempel separata språkversioner av PDF:en), och varje bilaga hämtas via sitt `product_attachment_id` mot `POST /product_attachments/{id}/generate_download_link.json` (med `/volumes/{id}/generate_download_link.json` som reserv). Android-appen hämtar filen direkt, medan webbappen provar direkt mot Ravelry först och använder en CORS-proxy som backup vid behov (första hämtningen efter vila kan ta upp till cirka en minut).
 
 ## 7. Varvräknaren
 
