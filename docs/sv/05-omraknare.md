@@ -22,7 +22,8 @@ Tjockleken är en uppskattning. Fluffiga garn som mohair ser ofta tjockare ut ä
 **Yarn chicken – räcker garnet?** Hjälp när du är osäker på om garnet räcker.
 - **Före start:** jämför vad mönstret kräver med det du har (gram, eller meter om garnet skiljer sig).
 - **Under stickning:** fyll in garn vid start, garn kvar nu och hur långt du kommit (varv, cm eller procent). Välj **form**: *Rakt*, *Växer* (sjal) eller *Avtar* (mössa), eftersom åtgången per varv ändras med formen.
-- **Spela (🧶 Spela):** Öppnar minispelet *Yarn Chicken* där du kan testa nerverna i en paus från stickningen.
+- **Spela:** Längst ner i kortet finns raden **Yarn chicken** med knappen **Spela**, som öppnar minispelet med musik inspirerad av *Chicken Dance*.
+
 
 Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räcker inte) med tips.
 
@@ -32,6 +33,8 @@ Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räc
 
 **Öknings-/minskningsräknare.** Hjälper dig att fördela ökningar och minskningar jämnt utan att maskorna klumpar ihop sig.
 - **På ett varv:** Fyll i nuvarande maskantal och hur många maskor du vill öka (`+`) eller minska (`−`). Appen räknar ut en balanserad fördelning över hela varvet.
+- **Tappad maska (Spela):** Längst ner i kortet finns knappen **Spela** för minispelet *Tappad maska*. Tryck när den spetsiga trästickan är inne i den gyllene ringen för att rädda maskan uppåt. Stickan vänder håll vid varje träff, en miss backar 1 maska och från **nivå 4** tickar 1 maska nedåt av sig själv om du väntar för länge (5,0 sekunder på nivå 4, minus 0,45 sekunder per nivå ner till lägst 2,2 sekunder). Musiken har skräckfilmstema och rekordet sparas lokalt.
+
 - **Över flera varv:** Fyll i totalt antal maskor att öka eller minska, över hur många varv det ska ske samt om ändringen görs i båda sidor (2 m per gång) eller i ena sidan (1 m per gång).
 - **Skapa räknare av detta:** Vid fördelning över flera varv kan du skapa en extra formningsräknare direkt i projektets varvräknare (`+`), som räknar ner till nästa ändring och ger ifrån sig ett pling och blinkar varje gång det är dags.
 
@@ -42,6 +45,7 @@ Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räc
 - **Stickmätare:** Lägg en omärkt sticka direkt mot cirkeln på skärmen och dra reglaget tills cirkeln matchar stickans tjocklek (`2,0–10,0 mm` samt US-storlek).
 
 **Min garnstash (restgarner).** Spara dina restnystan med färg, namn, vikt i gram, garntjocklek (*Lace*, *Fingering*, *Sport*, *DK*, *Worsted/Aran*, *Bulky*) samt uppgifter från banderollen (`m` och `g`). Appen räknar automatiskt ut hur många meter varje nystan motsvarar och låter dig justera vikten med `−10g` och `+10g` efter hand som du stickar. Dina sparade nystan dyker också upp som snabbknappar direkt inne i randgeneratorn.
+Längst ner i kortet finns raden **Red ut härvan** med knappen **Spela**. Dra nystanen tills inga trådar korsar varandra – har du minst två garner sparade i stashen hämtas färgerna direkt därifrån. Musiken går i en skev 7-taktsloop och rekordet sparas lokalt. Alla tre minispelen öppnas i samma helskärmsvy med appens logga på startskärmen, stöd för ljust och mörkt läge, 13 språk, tillbaka-pil (`←`), omstart (`↻`) och gemensam ljudknapp (`🔊` / `🔇`).
 
 **Färgbytes- & randgenerator.** Planera ränder med 2–6 garnfärger (hämtade från din garnstash, från projektets diagram eller valda fritt) i fyra lägen:
 - **Klassiska:** ange exakt antal varv per färg som upprepas över hela arbetet.
@@ -50,7 +54,3 @@ Svaret i kalkylatorn visas som grönt (räcker), gult (knappt) eller rött (räc
 - **Restgarn:** fördelar ränderna i proportion till hur många meter du har av varje färg (med **Slumpa ny variant**) så att alla nystan tar slut samtidigt.
 
 Välj vad du ska sticka (*Strumpa*, *Mössa*, *Halsduk*, *Tröja*, *Pläd* eller *Valfritt*) samt bredd och varv per 10 cm för att se randningens storlek i cm och om garnet räcker (`✅` / `⚠️`). Med ett tryck kan du sedan skicka randningen rakt in i projektets **Diagram**, öppna den i **Varvräknaren** eller spara förhandsgranskningen som bild.
-
-
----
-[← Tillbaka till översikten](README.md) · [Hela handboken i en fil](../../MANUAL-sv.md)

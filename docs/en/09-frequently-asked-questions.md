@@ -13,6 +13,3 @@
 **Does the app cost anything?** No. The app is free and always will be. Voluntary contributions are available via the logo menu if you want to support development.
 
 **Something isn't working or you have an idea?** Reach out on Instagram (@nifelsnystan) or join the Discord community. Links are available when you tap the logo.
-
----
-[← Back to overview](README.md) · [Whole guide in one file](../../MANUAL-en.md)

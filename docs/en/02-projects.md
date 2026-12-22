@@ -27,6 +27,3 @@ The Projects tab shows all of your projects.
 - **Export all** saves all projects, cover images, and PDF files into one file.
 - **Only this project** saves just the currently open project.
 - **Import backup** loads a saved file, for example on another phone or computer. If a project already exists, the newest version is kept so newer work is never overwritten.
-
----
-[← Back to overview](README.md) · [Whole guide in one file](../../MANUAL-en.md)

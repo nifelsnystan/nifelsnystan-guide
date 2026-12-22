@@ -28,5 +28,4 @@ På fliken Diagram ritar du stickdiagram som en bild av rutor, i färg eller med
 
 **Spara och öppna.** **Spara som PDF** och **Spara som bild** ger en sida med logotyp, projektnamn, diagram med siffror, teckenförklaring och dina anteckningar. **Öppna i läsaren** visar diagrammet på fliken PDF så att du kan använda markeringslinjerna.
 
----
-[← Tillbaka till översikten](README.md) · [Hela handboken i en fil](../../MANUAL-sv.md)
+**Flera diagram per projekt.** Ett projekt kan innehålla flera separata diagram (till exempel ett för bård, ett för ok och ett för ärm). Via diagrammenyn och knapparna för diagramhantering växlar du mellan projektets diagram, lägger till nya och hanterar dem var för sig utan att skriva över de andra.

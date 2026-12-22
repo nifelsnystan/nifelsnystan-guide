@@ -14,13 +14,10 @@ Nifels Nystan is an app made for knitters. You can draw and import charts, organ
 **At the very top of the app** you will also find:
 - **The logo** – tap it for links to Instagram, Discord, and ways to support development.
 - **The calculator icon** – opens **Calculators** directly (see section 5).
-- **The flag** – choose language. The app is available in Swedish, English, Norwegian, Finnish, and Estonian. You choose your language the first time you open the app.
+- **The flag** – choose language. The app is available in 13 languages (Swedish, English, Norwegian, Danish, Finnish, Estonian, Icelandic, German, Dutch, French, Spanish, Ukrainian, and Japanese). You choose your language the first time you open the app.
 
 **Quick start**
 1. Tap **New project** on the Projects tab.
 2. Upload your pattern PDF on the **PDF** tab to read it in the app, or go to **Chart** to draw or import a chart.
 3. Open **Row counter** when you start knitting to track rows, stitches, and chart rows.
 4. Tap the **calculator icon** in the top-right corner whenever you need to check gauge, substitute yarn, or see if your yarn is enough.
-
----
-[← Back to overview](README.md) · [Whole guide in one file](../../MANUAL-en.md)

@@ -22,7 +22,7 @@ Thickness is an estimate. Fluffy yarns like mohair often knit up thicker than we
 **Yarn chicken – is there enough yarn?** Help when you are unsure if your yarn will last.
 - **Before starting:** compare what the pattern requires against what you have (in grams, or in meters if substituting yarn).
 - **While knitting:** enter starting yarn weight, remaining yarn weight, and progress (rows, cm, or percent). Choose **shape**: *Straight*, *Growing* (shawl), or *Decreasing* (hat), since yarn usage per row changes with shape.
-- **Play (🧶 Play):** Opens the *Yarn Chicken* mini-game so you can test your nerves during a knitting break.
+- **Play:** At the bottom of the card is a **Yarn chicken** row with a **Play** button that opens the mini-game with music inspired by the *Chicken Dance*.
 
 The calculator result shows green (enough), yellow (close), or red (not enough) with tips.
 
@@ -34,6 +34,7 @@ The calculator result shows green (enough), yellow (close), or red (not enough) 
 - **On a single row:** Enter your current stitch count and how many stitches to increase (`+`) or decrease (`−`). The app calculates a balanced distribution across the row.
 - **Over multiple rows:** Enter total stitches to increase or decrease, over how many rows, and whether shaping happens at both edges (2 sts per shaping row) or one edge (1 st per shaping row).
 - **Create counter from this:** For multi-row shaping, create a dedicated shaping counter directly in your project's row counter (`+`) that counts down to the next shaping row and chimes and flashes when it is time.
+- **Dropped stitch (Play):** At the bottom of the card is a **Play** button for the *Dropped stitch* mini-game. Tap when the pointed wooden knitting needle passes inside the golden ring to rescue the stitch upward. The needle reverses direction on every catch, a miss drops 1 stitch, and starting at **level 4** a stitch slips down on its own if you wait too long (5.0 seconds at level 4, minus 0.45 seconds per level down to a 2.2-second floor). Features horror-film music and saves the high score locally.
 
 **Tape measure & gauge ruler.** Measure knitting and needles directly on screen at true physical scale:
 - **Calibrate:** Calibrate your screen once by holding a standard **bank card (`85.6 × 54.0 mm`)** or a **4×2 LEGO brick (`31.8 × 15.8 mm`)** against the screen and adjusting the slider until the box matches. Saved per device.
@@ -42,6 +43,7 @@ The calculator result shows green (enough), yellow (close), or red (not enough) 
 - **Needle sizer:** Place an unmarked needle directly against the on-screen circle and adjust the slider until it matches (`2.0–10.0 mm` plus US size).
 
 **My yarn stash (leftovers).** Save your leftover skeins with color, name, weight in grams, yarn weight (*Lace*, *Fingering*, *Sport*, *DK*, *Worsted/Aran*, *Bulky*), and label length (`m` and `g`). The app automatically estimates the remaining length in meters and lets you adjust the weight with `−10g` and `+10g` as you knit. Your saved skeins also appear as quick-pick buttons inside the stripe generator.
+At the bottom of the card is an **Untangle the skein** row with a **Play** button. Drag the yarn balls until no strands cross – if you have at least two yarns saved in your stash, their colors are pulled straight into the game. Features an off-kilter 7-beat loop and saves the high score locally. All three mini-games open in the same full-screen view with the app logo on the start screen, light and dark mode, 13 languages, a back arrow (`←`), restart (`↻`), and a shared mute button (`🔊` / `🔇`).
 
 **Color change & stripe generator.** Design stripes with 2–6 yarn colors (loaded from your stash, from your project's chart, or picked freely) in four modes:
 - **Classic:** enter the exact number of rows per color to repeat across the piece.
@@ -50,6 +52,3 @@ The calculator result shows green (enough), yellow (close), or red (not enough) 
 - **Leftovers:** distributes stripes proportionally to the remaining meters of each color (with **Roll new variation**) so all skeins run out at the same time.
 
 Choose what you are knitting (*Sock*, *Hat*, *Scarf*, *Sweater*, *Blanket*, or *Custom*) along with width and rows per 10 cm to see the finished size in cm and whether your yarn is enough (`✅` / `⚠️`). With one tap you can send the stripe pattern straight to your project's **Chart**, open it in the **Row counter**, or save the preview as an image.
-
----
-[← Back to overview](README.md) · [Whole guide in one file](../../MANUAL-en.md)

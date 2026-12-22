@@ -28,5 +28,4 @@ On the Chart tab you draw knitting charts as a grid of squares, in color or with
 
 **Save and open.** **Save as PDF** and **Save as image** export a page with logo, project name, numbered chart, legend, and your notes. **Open in reader** opens the chart on the PDF tab so you can use the marker lines.
 
----
-[← Back to overview](README.md) · [Whole guide in one file](../../MANUAL-en.md)
+**Multiple charts per project.** A project can hold multiple separate charts (for example, one for a border, one for the yoke, and one for a sleeve). Use the chart menu and chart management buttons to switch between charts, add new ones, and edit them separately without overwriting the others.
