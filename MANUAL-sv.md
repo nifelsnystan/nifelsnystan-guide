@@ -24,7 +24,7 @@ Du behöver inte hämta något i App Store – lägg bara till webbappen på din
 **Längst upp i appen** finns också:
 - **Logotypen** – tryck på den för att se länkar till Instagram, Discord och stöd till utvecklingen.
 - **Kalkylatorikonen** – öppnar **Omräknare** direkt (se avsnitt 5).
-- **Flaggan** – välj språk. Appen finns på svenska, engelska, norska, finska och estniska. Första gången du startar appen får du välja språk.
+- **Flaggan** – välj språk. Appen finns på 13 språk (svenska, engelska, norska, danska, finska, estniska, isländska, tyska, nederländska, franska, spanska, ukrainska och japanska). Första gången du startar appen får du välja språk.
 
 **Snabbstart**
 1. Tryck **Nytt projekt** på fliken Projekt.
