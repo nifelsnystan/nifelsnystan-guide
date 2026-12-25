@@ -1,5 +1,5 @@
 # Nifels Nystan – instruktionsbok / user guide
-[Hemsida/Homepage] (https://nifelsnystan.github.io/nifelsnystan)
+- [Hemsida/Homepage] (https://nifelsnystan.github.io/nifelsnystan)
 
 En gratis stickapp: diagram, projekt, PDF-läsare, garnräknare och varvräknare. · A free knitting app: charts, projects, PDF reader, yarn calculators and a row counter.
 
