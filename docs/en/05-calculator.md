@@ -1,54 +1,52 @@
 ## 5. Calculators
 
-Tap the **calculator icon** in the top-right corner to open Calculators. All tools are organized as collapsible cards and your inputs are saved per project.
+Tap the **calculator icon** in the top right corner to open Calculators. Each tool is a collapsible card and your values are saved in the project.
 
-**Gauge.** Enter the pattern's stitches and rows per 10 cm along with your swatch measurements. The app shows your percentage difference, what it means for garment sizing, and whether to try larger or smaller needles. Wash and block your swatch before measuring.
+**Gauge.** Enter the pattern's stitches and rows per 10 cm alongside your own washed and dried swatch. The app shows the percentage difference, what it means for garment size, and whether to try larger or smaller needles.
 
-**Measurements to stitches and rows.** Enter desired width and height in cm to get stitch and row counts. **Create chart from measurements** generates a blank chart in that exact size.
+**Measurements to stitches and rows.** Enter target width and height in cm to get stitch and row counts. **Create chart from measurements** creates a blank chart in that size.
 
-**Yarn substitution and cost.**
-1. Enter the original yarn: pattern requirement (g), meters and grams per ball, and price. The original can use up to three strands held together.
-2. Add up to four **alternatives** (A–D). Each alternative can combine a main yarn with one or two **carry-along strands**, such as a lace-weight mohair.
+**Yarn swap and cost.**
+1. Enter the original yarn: pattern requirement (g), meters and grams per skein, and price. The original can use up to three strands.
+2. Add up to four **alternatives** (A–D). Each alternative can combine a main yarn with one or two **held-together strands**, such as a laceweight mohair.
 3. The app calculates:
-   - whether the combination matches the original **thickness** (based on weight per meter),
-   - how many balls and grams of each strand you need, including **margin**,
-   - total cost, savings compared to the original, and price per 100 m.
-4. **Save comparison as PDF** or **Save as image** exports the breakdown.
+   - whether the combination roughly matches the original **weight** (based on weight per meter),
+   - how many skeins and grams of each strand you need, including **margin**,
+   - total cost, savings vs. original, and price per 100 m.
+4. **Save comparison as PDF** or **Save as image** exports the result.
 
-Thickness is an estimate. Fluffy yarns like mohair often knit up thicker than weight alone suggests, so always knit a swatch.
+Weight matching is an estimate. Halo yarns like mohair often knit up thicker than weight alone suggests, so always swatch.
 
-**Garment calculator.** Helps you calculate stitch and row counts for a garment. Fill in the fields in the card.
+**Garment calculator.** Calculates stitch and row counts from your measurements and gauge (stitches and rows per 10 cm in the Gauge card). Choose **Top-down sweater, round yoke**, **Top-down sweater, raglan**, or **Hat**, and tap **Use chart width** to pull stitch count directly from your chart.
+**Yarn chicken – will it last?** Helps when you are unsure if your yarn is enough.
+- **Before starting:** compare what the pattern requires against what you have (in grams, or meters if the yarn differs).
+- **While knitting:** enter starting yarn, yarn remaining now, and progress (rows, cm, or percent). Pick a **shape**: *Straight*, *Growing* (shawl), or *Decreasing* (hat), since yarn usage per row changes with shape.
 
-**Yarn chicken – is there enough yarn?** Help when you are unsure if your yarn will last.
-- **Before starting:** compare what the pattern requires against what you have (in grams, or in meters if substituting yarn).
-- **While knitting:** enter starting yarn weight, remaining yarn weight, and progress (rows, cm, or percent). Choose **shape**: *Straight*, *Growing* (shawl), or *Decreasing* (hat), since yarn usage per row changes with shape.
-- **Play:** At the bottom of the card is a **Yarn chicken** row with a **Play** button that opens the mini-game with music inspired by the *Chicken Dance*.
+The calculator shows green (enough), yellow (close), or red (short) with tips.
 
-The calculator result shows green (enough), yellow (close), or red (not enough) with tips.
+**Needle size.** Enter mm to see the closest US size.
 
-**Needle size.** Enter mm to see the closest US needle size.
+**Yarn swap checklist.** Check off swatch, fiber, strands, meters and margin, and total price. Checkmarks are saved per project.
 
-**Yarn substitution checklist.** Check off key steps: swatch, fiber content, strands, yardage and margin, total price. Checkboxes are saved per project.
+**Increase/decrease calculator.** Distributes increases and decreases evenly so shaping does not bunch up.
+- **Across one row:** enter current stitch count and how many stitches to increase (+) or decrease (−). The app produces a balanced distribution across the row.
+- **Over multiple rows:** enter total stitches to increase or decrease, total rows, and whether shaping happens on both sides (2 sts per shaping row) or one side (1 st per shaping row).
+- **Create counter from this:** for multi-row shaping, add a dedicated shaping counter straight to the project's row counter (+) that counts down to the next shaping row and chimes/flashes when it is time.
 
-**Increase / decrease calculator.** Helps you space increases or decreases evenly so stitches never bunch up.
-- **On a single row:** Enter your current stitch count and how many stitches to increase (`+`) or decrease (`−`). The app calculates a balanced distribution across the row.
-- **Over multiple rows:** Enter total stitches to increase or decrease, over how many rows, and whether shaping happens at both edges (2 sts per shaping row) or one edge (1 st per shaping row).
-- **Create counter from this:** For multi-row shaping, create a dedicated shaping counter directly in your project's row counter (`+`) that counts down to the next shaping row and chimes and flashes when it is time.
-- **Dropped stitch (Play):** At the bottom of the card is a **Play** button for the *Dropped stitch* mini-game. Tap when the pointed wooden knitting needle passes inside the golden ring to rescue the stitch upward. The needle reverses direction on every catch, a miss drops 1 stitch, and starting at **level 4** a stitch slips down on its own if you wait too long (5.0 seconds at level 4, minus 0.45 seconds per level down to a 2.2-second floor). Features horror-film music and saves the high score locally.
+**Tape measure & gauge ruler.** Measure knitting and needles directly against your screen at real scale:
+- **Calibrate:** calibrate the screen once by holding a standard **bank card (85.6 × 54.0 mm)** or a **4×2 LEGO brick (31.8 × 15.8 mm)** against the screen and dragging the slider until the box matches exactly. Saved on your device.
+- **Tape measure:** measure in **cm** or **inches** with two movable markers (**A** and **B**) showing exact distance.
+- **Gauge:** displays a **10 cm** or **5 cm** frame on screen. Enter stitches and rows counted inside the frame and tap **Use in project gauge** to apply them directly.
+- **Needle sizer:** place an unmarked needle against the on-screen circle and adjust the slider until it matches (2.0–10.0 mm plus US size).
 
-**Tape measure & gauge ruler.** Measure knitting and needles directly on screen at true physical scale:
-- **Calibrate:** Calibrate your screen once by holding a standard **bank card (`85.6 × 54.0 mm`)** or a **4×2 LEGO brick (`31.8 × 15.8 mm`)** against the screen and adjusting the slider until the box matches. Saved per device.
-- **Tape measure:** Measure in **cm** or **inches** using two draggable markers (**A** and **B**) showing the exact distance between them.
-- **Gauge:** Displays a **10 cm** or **5 cm** measuring frame on screen. Enter how many stitches and rows you count inside the frame and tap **Use in project gauge** to transfer the values directly.
-- **Needle sizer:** Place an unmarked needle directly against the on-screen circle and adjust the slider until it matches (`2.0–10.0 mm` plus US size).
+**My yarn stash (leftovers).** Save leftover skeins with color, name, weight in grams, yarn weight (*Lace*, *Fingering*, *Sport*, *DK*, *Worsted/Aran*, *Bulky*), and ball-band specs (m and g). The app automatically calculates remaining meters and lets you adjust weight by −10g and +10g as you knit. Saved skeins also appear as quick buttons inside the stripe generator. You can also import your stash from Ravelry using the button next to **+ Add to stash**.
 
-**My yarn stash (leftovers).** Save your leftover skeins with color, name, weight in grams, yarn weight (*Lace*, *Fingering*, *Sport*, *DK*, *Worsted/Aran*, *Bulky*), and label length (`m` and `g`). The app automatically estimates the remaining length in meters and lets you adjust the weight with `−10g` and `+10g` as you knit. Your saved skeins also appear as quick-pick buttons inside the stripe generator.
-At the bottom of the card is an **Untangle the skein** row with a **Play** button. Drag the yarn balls until no strands cross – if you have at least two yarns saved in your stash, their colors are pulled straight into the game. Features an off-kilter 7-beat loop and saves the high score locally. All three mini-games open in the same full-screen view with the app logo on the start screen, light and dark mode, 13 languages, a back arrow (`←`), restart (`↻`), and a shared mute button (`🔊` / `🔇`).
+**Color-change & stripe generator.** Plan stripes with 2–6 yarn colors (from your stash, project chart, or custom colors) in four modes:
+- **Classic:** set exact rows per color repeated across the piece.
+- **Random:** set minimum and maximum stripe height and tap **Shuffle new variant** until you like the rhythm.
+- **Fibonacci:** builds stripes following the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13... rows).
+- **Leftover yarn:** proportions stripes to the remaining meters of each color (with **Shuffle new variant**) so skeins finish together.
 
-**Color change & stripe generator.** Design stripes with 2–6 yarn colors (loaded from your stash, from your project's chart, or picked freely) in four modes:
-- **Classic:** enter the exact number of rows per color to repeat across the piece.
-- **Random:** set minimum and maximum stripe height and tap **Roll new variation** until you find a rhythm you like.
-- **Fibonacci:** builds organic stripes following the Fibonacci sequence (`1, 1, 2, 3, 5, 8, 13...` rows).
-- **Leftovers:** distributes stripes proportionally to the remaining meters of each color (with **Roll new variation**) so all skeins run out at the same time.
+Choose what you are knitting (*Sock*, *Hat*, *Scarf*, *Sweater*, *Blanket*, or *Custom*) plus width and rows per 10 cm to see stripe height in cm and whether you have enough yarn (✅ / ⚠️). Send the stripe plan straight to **Charts**, open it in **Row Counter**, or save the preview as an image.
 
-Choose what you are knitting (*Sock*, *Hat*, *Scarf*, *Sweater*, *Blanket*, or *Custom*) along with width and rows per 10 cm to see the finished size in cm and whether your yarn is enough (`✅` / `⚠️`). With one tap you can send the stripe pattern straight to your project's **Chart**, open it in the **Row counter**, or save the preview as an image.
+**Games.** Under **Games** you find six small knitting mini-games for a break between rows: **Yarn chicken**, **Untangle the skein**, **Dropped stitch**, **Malmasken**, **Första snön**, and **Outyarn Ångermanland**.

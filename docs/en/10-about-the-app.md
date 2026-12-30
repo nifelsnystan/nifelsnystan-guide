@@ -1,3 +1,3 @@
-## 10. About the app
+## 10. About the App
 
-Nifels Nystan is built for knitters and continues to grow from your feedback. This user guide is a living document updated alongside the app.
+Nifels Nystan is built for knitters and continues to grow from community feedback. This guide is a living document updated alongside the app.

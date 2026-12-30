@@ -1,15 +1,15 @@
 ## 9. FAQ
 
-**Where are my projects saved?** Locally on your device, not on a server. Uninstalling the app deletes them, so make regular backups.
+**Where are my projects stored?** On your device, not on a server. Uninstalling the app deletes them, so keep a backup.
 
-**Can I switch phones?** Yes. Export a backup, send the file to your new device, and choose **Import backup**.
+**Can I switch phones?** Yes. Export a backup, send the file to the new device, and tap **Import backup**.
 
-**Why are chart columns numbered from right to left?** That is standard for knitting charts since right-side rows are worked from right to left.
+**Why are columns numbered from the right?** That matches standard knitting charts, since right-side rows are worked from right to left.
 
-**Does the app require internet?** Most features work offline. The PDF reader and PDF export load libraries from the internet and require a connection.
+**Does the app require internet?** Most features work offline. The PDF reader and PDF export load libraries online, so those parts require a connection.
 
-**How do I change language?** Tap the flag icon at the top.
+**How do I change language?** Tap the flag at the top.
 
-**Does the app cost anything?** No. The app is free and always will be. Voluntary contributions are available via the logo menu if you want to support development.
+**Does the app cost anything?** No. It is free and will stay free. If you want to support development, optional contributions are linked under the logo.
 
-**Something isn't working or you have an idea?** Reach out on Instagram (@nifelsnystan) or join the Discord community. Links are available when you tap the logo.
+**Something broken or have an idea?** Reach out on Instagram (@nifelsnystan) or in the Discord group. Links are under the logo.
