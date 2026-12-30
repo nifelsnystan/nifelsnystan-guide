@@ -10,10 +10,10 @@ Nifels Nystan is an app for knitters. You can draw and import charts, organize p
 Download the app directly on [Google Play](https://play.google.com/store/apps/details?id=com.nifelsnystan.app).
 
 ### 📱 Using iPhone or iPad? Add the app to your Home Screen
-You do not need to download anything from the App Store – just add the web app to your Home Screen via **Safari** and it works like a regular app (including offline):
-1. Open **Safari** and go to **nifelsnystan.github.io/app/** *(or tap **Open in browser** on the website)*.
+You do not need to download anything from the App Store – just add the web app to your Home Screen via **Safari** and it works like a regular app (most features also work offline):
+1. Open **Safari** and go to **[web app (PWA)](https://nifelsnystan.github.io/app/)**.
 2. Tap the **Share button** at the bottom center (the square with an arrow pointing up).
-3. Scroll down and choose **Add to Home Screen**.
+3. Scroll down and choose **Add to Home Screen** (turn on **Open as Web App**).
 4. Tap **Add** in the top right corner.
 
 **Four tabs** in the main menu:
