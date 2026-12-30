@@ -4,10 +4,10 @@ Nifels Nystan är en app för dig som stickar. Du kan rita och läsa in diagram,
 ### 🤖 Har du Android?
 Hämta appen direkt i [Google Play](https://play.google.com/store/apps/details?id=com.nifelsnystan.app).
 ### 📱 Har du iPhone eller iPad? Lägg appen på hemskärmen
-Du behöver inte hämta något i App Store – lägg bara till webbappen på din hemskärm via **Safari** så fungerar den precis som en vanlig app (även offline):
-1. Öppna **Safari** och gå till **nifelsnystan.github.io/app/** *(eller tryck på **Öppna i webbläsaren** på hemsidan)*.
-2. Tryck på **Dela-knappen** längst ner i mitten (fyrkanten med en pil uppåt).
-3. Bläddra ner och välj **Lägg till på hemskärmen**.
+Du behöver inte hämta något i App Store – lägg bara till webbappen på din hemskärm via **Safari** så fungerar den precis som en vanlig app (det mesta fungerar även offline):
+1. Öppna **Safari** och gå till **[webbappen (PWA)](https://nifelsnystan.github.io/app)**.
+2. Tryck på **Dela-knappen** (fyrkanten med en pil uppåt – längst ner på iPhone eller uppe till höger på iPad).
+3. Bläddra ner och välj **Lägg till på hemskärmen** (slå på **Öppna som webbapp**).
 4. Tryck på **Lägg till** uppe till höger.
 
 **Fyra flikar** i huvudmenyn:
