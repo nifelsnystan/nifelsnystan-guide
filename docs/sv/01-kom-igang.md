@@ -1,6 +1,8 @@
 ## 1. Kom igång
 
 Nifels Nystan är en app för dig som stickar. Du kan rita och läsa in diagram, hålla ordning på projekt, läsa PDF-mönster med hjälp av markeringslinjer, räkna garn och kostnad och hålla koll på varven.
+### 🤖 Har du Android?
+Hämta appen direkt i [Google Play](https://play.google.com/store/apps/details?id=com.nifelsnystan.app).
 ### 📱 Har du iPhone eller iPad? Lägg appen på hemskärmen
 Du behöver inte hämta något i App Store – lägg bara till webbappen på din hemskärm via **Safari** så fungerar den precis som en vanlig app (även offline):
 1. Öppna **Safari** och gå till **nifelsnystan.github.io/app/** *(eller tryck på **Öppna i webbläsaren** på hemsidan)*.

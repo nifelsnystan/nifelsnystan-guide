@@ -24,7 +24,7 @@ På fliken Diagram ritar du stickdiagram som en bild av rutor, i färg eller med
 
 **Garn per färg.** Sticka en provlapp i slätstickning, väg den och fyll i uppgifterna. Appen räknar ut hur många gram av varje färg som går åt. Du anger hur många gånger diagrammet upprepas i bredd och höjd, extra åtgång för flerfärg (%) och marginal (%).
 
-**Rendera.** Visar diagrammet som om det var stickat. Resultatet kan sparas som bild.
+**Rendera som stickning.** Visar mönstret som stickade maskor i färgerna i din palett. Maskornas form följer stickfastheten i Omräknaren (annars 22 maskor och 30 varv per 10 cm). Justera med reglagen **Storlek** (standard 20) och **Fluff** (standard 45), tryck **Rendera** och välj **Spara som bild**.
 
 **Spara och öppna.** **Spara som PDF** och **Spara som bild** ger en sida med logotyp, projektnamn, diagram med siffror, teckenförklaring och dina anteckningar. **Öppna i läsaren** visar diagrammet på fliken PDF så att du kan använda markeringslinjerna.
 

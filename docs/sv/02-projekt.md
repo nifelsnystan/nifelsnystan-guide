@@ -3,6 +3,7 @@
 Fliken Projekt visar alla dina projekt.
 
 - **Nytt projekt** skapar ett nytt, tomt projekt.
+- **Importera från Ravelry** loggar in mot ditt Ravelry-bibliotek och hämtar mönster, stickfasthet och PDF-filer direkt in i projektet.
 - **Lista / Bilder** växlar mellan en lista med knappar och en bildvy.
 - **Pågående / Färdiga / Alla** – Pågående visar bara projekt som inte är markerade som färdiga. Siffran visar antalet.
 - Tryck på ett projekt för att öppna det direkt i **PDF**-läsaren.
