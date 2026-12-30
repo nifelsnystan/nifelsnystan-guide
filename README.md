@@ -1,11 +1,12 @@
 # Nifels Nystan – instruktionsbok / user guide
-- [Hemsida/Homepage] (https://nifelsnystan.github.io/nifelsnystan)
 
-En gratis stickapp: diagram, projekt, PDF-läsare, garnräknare och varvräknare. · A free knitting app: charts, projects, PDF reader, yarn calculators and a row counter.
+- [Hemsida / Homepage](https://nifelsnystan.github.io/nifelsnystan/) · [Android (Google Play)](https://play.google.com/store/apps/details?id=com.nifelsnystan.app) · [Webbapp / Web app-PWA (iPhone, iPad & dator)](https://nifelsnystan.github.io/app/)
+
+En 100 % gratis, reklamfri stickapp på 13 språk: projekt med Ravelry-import, flera diagram per projekt med rendering som stickning, PDF-läsare med radmarkörer, varvräknare, stickfasthets- och plaggkalkylator, skärmkalibrering (bankkort / 4×2 LEGO-bit), garnstash, 4-läges randgenerator, QR-delning och 6 pausspel. · A 100% free, ad-free knitting app in 13 languages: projects with Ravelry import, multiple charts per project with knitted stitch rendering, PDF reader with row markers, row counter, gauge and garment calculators, screen calibration (bank card / 4×2 LEGO brick), yarn stash, 4-mode stripe generator, QR sharing, and 6 mini-games.
 
 ## Läs / Read
-- 🇸🇪 [Användarhandbok (hela i en fil)](MANUAL-sv.md) · [Avsnitt för avsnitt](docs/sv/README.md)
-- 🇬🇧 [User guide (whole guide in one file)](MANUAL-en.md) · [Section by section](docs/en/README.md)
+- 🇸🇪 [Användarhandbok (hela i en fil, v1.2)](MANUAL-sv.md) · [Avsnitt för avsnitt](docs/sv/README.md)
+- 🇬🇧 [User guide (whole guide in one file, v1.2)](MANUAL-en.md) · [Section by section](docs/en/README.md)
 
 ## Fråga en AI / Ask an AI
 Du kan ställa frågor om appen direkt till en AI som läser handboken. / You can ask questions about the app to an AI that reads the guide.
